@@ -14,7 +14,7 @@ export function CategoryCard({ category, progress, index }: { category: Category
 
   return (
     <Card className="p-4 animate-in">
-      <button type="button" onClick={() => nav(`/category/${category.id}`)} className="flex w-full items-start gap-3 text-left">
+      <button type="button" onClick={() => nav(`/category/${encodeURIComponent(category.id)}`)} className="flex w-full items-start gap-3 text-left">
         <div className="grid size-12 shrink-0 place-items-center rounded-2xl" style={{ background: `${hue}1a`, color: hue }}>
           {isBiology(category.title) ? <Dna className="size-6" /> : <FlaskConical className="size-6" />}
         </div>
@@ -45,7 +45,7 @@ export function CategoryCard({ category, progress, index }: { category: Category
         </div>
         <button
           type="button"
-          onClick={() => nav(`/setup/learn?cat=${category.id}`)}
+          onClick={() => nav(`/setup/learn?cat=${encodeURIComponent(category.id)}`)}
           className="inline-flex min-h-11 items-center gap-1.5 rounded-xl bg-accent px-4 text-sm font-semibold text-accent-ink transition active:scale-[0.97]"
         >
           <Play className="size-4 fill-current" /> Почати

@@ -1,0 +1,69 @@
+{
+ "id": "praktykum-03",
+ "title": "Медична біологія — практикум за темами (тема 3)",
+ "description": "Організація потоку інформації у клітині. Регуляція експресії генів.",
+ "questions": [
+  {
+   "id": "praktykum-03-1fff499b76",
+   "number": 1,
+   "text": "A prokaryotic operon codes for 2 enzymes and 1 regulatory protein. The operon is expressed only in the presence of a particular sugar. Initial mapping of the operon has differentiated the nontranscribed sequences from the transcribed sequences. Deletion of 10 nucleotides from one of the nontranscribed sequences results in transcription of the operon in both the presence and absence of the sugar. Which of the following sequences was most likely affected?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Activator binding site."
+    },
+    {
+     "id": "B",
+     "html": "Activator gene."
+    },
+    {
+     "id": "C",
+     "html": "Operator."
+    },
+    {
+     "id": "D",
+     "html": "Promoter."
+    },
+    {
+     "id": "E",
+     "html": "Repressor gene."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-03-ad7b3c9ab6",
+   "number": 1,
+   "text": "Оперон прокаріот містить гени, що кодують 2 ферменти та білок-регулятор. Експресія оперона можлива лише за наявності специфічного вуглевода. Дослідження показало, що оперон містить послідовності нуклеотидів, із яких відбувається транскрипція, та ті, що не транскрибуються. Втрата 10 нуклеотидів із однієї ділянки оперона, що не транскрибується, призводить до траскрипції за наявності та відсутності в середовищі вуглевода. Яка з наведених нижче частин оперона була ймовірно уражена?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Сайт зв'язування індуктора."
+    },
+    {
+     "id": "B",
+     "html": "Ген-активатор."
+    },
+    {
+     "id": "C",
+     "html": "Оператор."
+    },
+    {
+     "id": "D",
+     "html": "Промотор."
+    },
+    {
+     "id": "E",
+     "html": "Ген-репресор."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+ТЕСТИ З МЕДИЧНОЇ БІОЛОГІЇ ЗА ТЕМАМИ (заняття 1–12)
+Розпізнано з 32 фото (с. 4–48 посібника). Кожен тест: англійська версія, українська версія, правильна відповідь (у посібнику — жирним).
+Текст збережено як у посібнику, без виправлень. Пояснення до відповідей не переписувались.
+У темах 5 і 12 тестів немає.
+
+==================== ТЕМА 1 ====================
+Заняття № 1 (назва теми не потрапила на фото)
+
+1. A college student goes to a fraternity party and consumes large quantities of beer. The alcohol in the beer is metabolized by the liver, with almost half the alcohol being oxidized to acetaldehyde. In which of the following sites does this reaction occur?
+A. Golgi bodies.
+B. Lysosomes.
+C. Mitochondrial matrix.
+D. Peroxisomes.
+E. Ribosomes.
+1. Студент коледжу на вечірці студентського братства випив багато пива. Алкоголь розщеплюється у печінці, частина його розщеплюється до ацетальдегіду. Де в клітині відбувається цей процес?
+A. Апараті Гольджі.
+B. Лізосомах.
+C. Матриксі мітохондрій.
+D. Пероксисомах.
+E. Рибосомах.
+Відповідь: D
+
+2. A pathologist is examining microscope slides of a skin biopsy from a patient with malignant melanoma. The pathologist notes in the microscopic description of the report that almost all of the melanoma cells have very large, visible nucleoli. This finding specifically suggests that these cells are making large amounts of which of the following?
+A. Cell surface markers.
+B. Golgi apparatus.
+C. Immunoglobulins.
+D. New DNA.
+E. Ribosomes.
+2. Патологоанатом досліджував мікроскопічні препарати шкіри у пацієнта із злоякісною меланомою. У своєму описі лікар вказує, що під мікроскопом майже всі клітини пухлини мають дуже великі ядерця, які добре візуалізуються. Кількість яких структур збільшена у даному випадку?
+A. Маркерів поверхні клітини.
+B. Апарату Гольджі.
+C. Імуноглобулінів.
+D. Нової ДНК.
+E. Рибосом.
+Відповідь: E
+
+3. A 25-year-old man and his wife go to a fertility clinic for evaluation. His wife has no significant past medical history and is given a "clean bill of health". He has had bronchiectasis and a history of recurrent sinusitis, and was diagnosed with situs inversus as a child. He is found to be sterile. What is the most likely cause of his infertility?
+A. Abnormal levels of sphingomyelinase.
+B. Abnormal structure of cilia.
+C. Fibrillin deficiency.
+D. 47, XXY karyotype.
+E. Hexosaminidase A deficiency.
+3. 25-річний чоловік та його дружина звернулися у клініку для обстеження. Дружина здорова. З анамнезу відомо, що чоловік хворіє на бронхоектаз та рецидивуючий синусит, а у дитинстві у чоловіка виявили situs inversus (дзеркальне розміщення внутрішніх органів). Дослідженнями встановлено, що чоловік не може стати батьком. Яка ймовірна причина стерильності чоловіка?
+A. Порушений вміст сфінгомієлінів.
+B. Порушення будови війок.
+C. Недостатність фібриліну.
+D. Каріотип 47, ХХУ.
+E. Недостатність гексамінідази А.
+Відповідь: B
+
+
+==================== ТЕМА 2 ====================
+Заняття № 2. Ядро еукаріотичної клітини. Морфологія хромосом. Каріотип людини. Характеристика нуклеїнових кислот. Будова гена про- та еукаріотів. Гени структурні, регуляторні, тРНК, рРНК. Репарація ДНК.
+
+1. A lethal mutation occurs in a bacterium, rendering it incapable of replicating its chromosome. Because of this mutation, DNA synthesis produces many short fragments of DNA that have RNA sequences at their 5' ends. The mutation is most likely in a gene encoding which of the following?
+A. DNA gyrase.
+B. DNA helicase.
+C. DNAligase.
+D. DNA polymerase I.
+E. Primase.
+1. У бактерії сталася летальна мутація, наслідком якої є нездатність реплікації бактеріальної хромосоми. Результатом цієї мутації під час реплікації ДНК є утворення великої кількості коротких фрагментів ДНК, що містять фрагменти РНК у їх 5' кінці. Яку молекулу кодує ген, де відбулася мутація?
+A. ДНК гіразу.
+B. ДНК геліказу.
+C. ДНК лігазу.
+D. ДНК полімеразу I.
+E. Праймазу.
+Відповідь: D
+
+2. A 45-year-old man is diagnosed with cancer of the proximal portion of the colon. His father died of colon cancer at the age of 52. He has 3 siblings. His 55-year-old brother has not been diagnosed with cancer, but his 57-year-old sister has an endometrial carcinoma, and his other sister died of ovarian cancer. A diagnosis of hereditary nonpolyposis colorectal cancer (HNPCC) is made. Which of the following types of mutations most likely occurred in this family?
+A. A mutation causing defects in the mismatch repair system.
+B. A point mutation in the gene coding for an excision exonuclease.
+C. A reciprocal translocation between chromosomes 8 and 14.
+D. Associated with the Epstein-Barr virus.
+E. Loss of the retinoblastoma (RB) tumor suppressor gene.
+2. У 45-річного чоловіка діагностовано рак проксимального відділу товстої кишки. Його батько помер від цієї ж хвороби у віці 52 роки. Він має трьох родичів. Його 55 річний старший брат, здоровий, а його 57–річна старша сестра має карциному ендометрію, а інша сестра померла від раку яєчника. Був встановлений спадковий неполіпозний колоректальний рак. Яка із перерахованих мутацій найбільш ймовірно спостерігається у цій сім'ї?
+A. Мутація, що викликає дефекти у системі репарації.
+B. Точкова мутація гена, що кодує вирізаючу ендонуклеазу.
+C. Реципрокна транслокація між 8 і 14 хромосомами.
+D. Пов'язана із вірусом Епштейна-Барра.
+E. Втрата пухлинного супресора гена ретинобластоми.
+Відповідь: A
+
+
+==================== ТЕМА 3 ====================
+Заняття № 3. Організація потоку інформації у клітині. Регуляція експресії генів.
+
+1. A prokaryotic operon codes for 2 enzymes and 1 regulatory protein. The operon is expressed only in the presence of a particular sugar. Initial mapping of the operon has differentiated the nontranscribed sequences from the transcribed sequences. Deletion of 10 nucleotides from one of the nontranscribed sequences results in transcription of the operon in both the presence and absence of the sugar. Which of the following sequences was most likely affected?
+A. Activator binding site.
+B. Activator gene.
+C. Operator.
+D. Promoter.
+E. Repressor gene.
+1. Оперон прокаріот містить гени, що кодують 2 ферменти та білок-регулятор. Експресія оперона можлива лише за наявності специфічного вуглевода. Дослідження показало, що оперон містить послідовності нуклеотидів, із яких відбувається транскрипція, та ті, що не транскрибуються. Втрата 10 нуклеотидів із однієї ділянки оперона, що не транскрибується, призводить до траскрипції за наявності та відсутності в середовищі вуглевода. Яка з наведених нижче частин оперона була ймовірно уражена?
+A. Сайт зв'язування індуктора.
+B. Ген-активатор.
+C. Оператор.
+D. Промотор.
+E. Ген-репресор.
+Відповідь: C
+
+==================== ТЕМА 4 ====================
+Заняття № 4. Життєвий цикл клітини. Поділ клітин. Гаметогенез.
+
+1. Boy-and-girl twins both begin to undergo puberty at age 14. In the development of their reproductive systems, which of the following characteristics is most similar for their respective spermatogenesis and oogenesis?
+A. Age at which meiosis begins.
+B. Amount of cytoplasm retained.
+C. DNA replication during meiosis.
+D. Length of prophase I.
+E. Transmission to fetus of mitochondrial DNA.
+1. У двійнят, хлопчика та дівчинки, у віці 14 років розпочався процес статевого дозрівання. Яка із наведених нижче характеристик їх репродуктивної системи є спільною для сперматогенезу та овогенезу?
+A. Вік, у якому починається мейотичні поділи клітин.
+B. Кількість цитоплазми у новоутворених клітинах не змінюється.
+C. Реплікація ДНК під час мейозу.
+D. Тривалість профази I.
+E. Передача плоду мітохондріальної ДНК.
+Відповідь: C
+
+2. An infant is evaluated for cognitive and physical birth defects. The geneticist suspects a rare genetic disorder that leads to gene duplication due to unequal crossing over during meiosis. This abnormality would mostly likely occur during the division of which of the following cells?
+A. Primary spermatocytes.
+B. Secondary spermatocytes.
+C. Spermatids.
+D. Spermatogonia.
+E. Spermatozoa.
+2. Лікар – генетик оглядає дитину з когнітивними та фізичними вродженими вадами. Він підозрює рідкісне спадкове захворювання, яке виникло внаслідок подвоєння генів, що в свою чергу є наслідком нерівномірного розходження хромосом під час мейозу. Під час поділу яких із наступних клітин, скоріше за все, відбудуться такі порушення?
+A. Первинних сперматоцитів.
+B. Вторинних сперматоцитів.
+C. Сперматид.
+D. Сперматогоній.
+E. Сперматозоїдів.
+Відповідь: A
+
+==================== ТЕМА 5 ====================
+Заняття № 5. Взаємодія алельних генів. Генетика груп крові.
+(тестів немає)
+
+==================== ТЕМА 6 ====================
+Заняття № 6 (назва теми не потрапила на фото)
+
+1. In assessing a patient with osteogenesis imperfecta, a history of bone fractures, as well as blue sclerae, are noted. These findings are an example of
+A. Allelic heterogeneity
+B. Gain-of-function mutation
+C. Locus heterogeneity
+D. Multiple mutations
+E. Pleiotropy
+При огляді пацієнта з порушенням остеогенезу відзначають переломи кісток, а також сині склери. Ці результати є прикладом
+A. Алельної гетерогенності
+B. Посилення функціональної мутації
+C. Локусної гетерогенності
+D. Багаторазових мутацій
+E. Блейотропії
+Відповідь: E
+
+==================== ТЕМА 7 ====================
+Заняття № 7. Зчеплене успадкування. Генетика статі.
+
+1. A 25-year-old woman has mild expression of hemophilia A. A genetic diagnosis reveals that she is a heterozygous carrier of a mutation in the X-linked factor VIII gene. What is the most likely explanation for mild expression of the disease in this individual?
+A. A high proportion of the X chromosomes carrying the mutation are active in this woman.
+B. Her father is affected, and her mother is a heterozygous carrier.
+C. Nonsense mutation causing truncated protein.
+D. One of her X chromosomes carries the SRY gene.
+E. X inactivation does not affect the entire chromosome.
+1. У 25-річної жінки спостерігається легка форма гемофілії А. Виявлено, що вона є гетерозиготним носієм мутації в Х-зчепленому гені фактора VIII. Яке найімовірніше пояснення легкої форми захворювання у жінки?
+A. Висока частка Х-хромосом, що несуть мутацію, активна у цієї жінки.
+B. Її батько хворий, а мати є гетерозиготним носієм.
+C. Нонсенс мутації, що викликають синтез вкороченого білка.
+D. Одна з її Х-хромосом несе ген SRY.
+E. Інактивація Х-хромосоми не впливає на всю хромосому.
+Відповідь: A
+
+==================== ТЕМА 8 ====================
+Заняття № 8. Мінливість, її форми та прояви.
+
+1. The severe form of alpha-1 antitrypsin deficiency is the result of a single nucleotide substitution that produces a single amino acid substitution. This is best described as a:
+A. Frameshift mutation.
+B. In-frame mutation.
+C. Missense mutation.
+D. Nonsense mutation.
+E. Splice-site mutation.
+1. Важка форма дефіциту альфа-1 антитрипсину є результатом заміни одного нуклеотиду триплета, що призводить до заміни однієї амінокислоти. Це є прикладом:
+A. Фреймшит мутації.
+B. In-frame мутації.
+C. Міссенс мутації.
+D. Нонсенс-мутації.
+E. Мутації у сайті сплайсингу.
+Відповідь: C
+
+2. A couple has one son, who is age 7. Multiple attempts to have a second child have ended in miscarriages and spontaneous abortions. Karyotypes of the mother, the father, and the most recently aborted fetus are represented schematically below. What is the most likely explanation for the most recent pregnancy loss?
+[РИСУНОК: схема хромосом — Mother / Father / Fetal tissue]
+A. Aneuploidy in the fetus.
+B. Fetus identified as a reciprocal translocation carrier.
+C. Nondisjunction during oogenesis in the mother.
+D. Partial monosomy and trisomy in the fetus.
+E. Unbalanced chromosomal material in the father.
+2. У пари є єдиний син 7-річного віку. Багаторазові спроби мати другу дитину закінчувались викиднями та самовільними абортами. Нижче схематично зображені каріотипи матері, батька та останнього абортивного матеріалу. Яке найбільш ймовірне пояснення спонтанного переривання вагітності?
+A. Анеуплоїдія у плода.
+B. Плід-носій реципрокної транслокації.
+C. Нерозходження хромосом під час овогенезу у матері.
+D. Часткова моносомія та трисомія у плода.
+E. Незбалансований хромосомний матеріал у батька.
+Відповідь: D
+
+3. A 38-year-old woman in her 15th week of pregnancy undergoes ultrasonography that reveals an increased area of nuchal transparency. Amniocentesis is recommended and performed at 16 weeks' gestation. The amniotic karyotype is 46,XYadd(18)(p.11.2), indicating additional chromosomal material on the short arm of one chromosome 18 at band 11.2. All other chromosomes are normal. What is the most likely cause of this fetal karyotype?
+A. A balanced reciprocal translocation in one of the parents.
+B. A balanced Robertsonian translocation in one of the parents.
+C. An isochromosome 18i(p) in one of the parents.
+D. Nondisjunction during meiosis 1 in one of the parents.
+E. Nondisjunction during meiosis 2 in one of the parents.
+3. При проведенні ультрасонографії у 38-річної жінки на 15-му тижні вагітності, в ділянці потилиці у плода було виявлено збільшену зону прозорості. Рекомендовано та проведено амніоцентез на 16-му тижні вагітності. Амніотичний каріотип - 46,XYadd(18)(p.11.2), що вказує на наявність додаткового хромосомного матеріалу на короткому плечі однієї хромосоми 18 пари на смузі 11.2. Всі інші хромосоми нормальні. Яка найбільш вірогідна причина виникнення такого каріотипу плода?
+A. Збалансована реципрокна транслокація в одного з батьків.
+B. Збалансована Робертсонівська транслокація в одного з батьків.
+C. Ізохромосома 18і (р) у одного з батьків.
+D. Нерозходження хромосом під час мейозу 1 у одного з батьків.
+E. Нерозходження хромосом під час мейозу 2 у одного з батьків.
+Відповідь: A
+
+4. A scientist exposes a culture of a bacterium with minimal nutritional requirements to a chemical mutagen, then streaks out the bacteria on plates filled with a complex medium supplemented with all necessary nutrients. When the bacteria begin growing, she isolates individual colonies and tests each one for the ability to grow on a minimal medium. Cells derived from colonies unable to grow on a minimal medium are considered mutants, and their genome is sequenced. In one case, she finds that a 2-nucleotide segment of DNA has been deleted. This deletion would most likely give rise to which of the following?
+A. Conservative mutation.
+B. Frameshift mutation.
+C. Missense mutation.
+D. Nonsense mutation.
+E. Silent mutation.
+4. Науковець виділила культуру бактерії, живлення якої здійснювалося на мінімальному поживному середовищі для виявлення дії хімічного мутагена. Потім було здійснено посів бактерій на середовищі з повноцінним вмістом поживних речовин. Коли колонія бактерій почала рости, науковець ізолювала окремі колонії та провела тестування кожної на можливість росту на середовищі із мінімальним вмістом нутрієнтів. Деякі клітини колонії, які не мали здатності рости на мінімальному поживному середовищі, розглядались як мутанти, і їх геном було секвеновано. Науковець виявила, що в даному випадку відбулась делеція 2-х нуклеотидів ДНК. Який вид мутації виявлено?
+A. Консервативна мутація.
+B. Фреймшит мутація.
+C. Місенс мутація.
+D. Нонсенс мутація.
+E. Сайлент мутація.
+Відповідь: B
+
+5. A 26-year-old woman and her 29-year-old husband have been trying to have a child for the past 3 years. During this time the woman has had 5 spontaneous abortions. The karyotypes of the mother, father, and the most recently aborted fetus all contained 46 chromosomes, and all pairs were normal except for the pairs shown below.
+[РИСУНОК: Mother's Karyotype / Father's Karyotype / Karyotype of Fetus; Chromosome 7, Chromosome 12]
+Which of the following events during spermatogenesis in the father is most likely to have produced the abnormal karyotype in the fetus?
+A. Adjacent segregation during meiosis.
+B. Alternate segregation during meiosis.
+C. A recombination event with paracentric inversion.
+D. A reciprocal translocation.
+E. A robertsonian translocation.
+5. 26 річна жінка та її 29 річний чоловік намагаються зачати дитину протягом 3 років. Впродовж цього часу у жінки було 5 викиднів. Каріотип матері, батька, та одного з останніх абортованого плоду представлений 46 хромосомами. Всі пари хромосом були нормальними, за винятком пар, зображених на малюнку.
+Котрі з перерахованих порушень сперматогенезу є найбільш ймовірною причиною порушень каріотипу у плоду?
+A. Розходження гомологічних хромосом під час мейозу.
+B. Альтернативна сегрегація хромосом під час мейозу.
+C. Рекомбінація з парацентричною інверсією.
+D. Реципрокна транслокація.
+E. Робертсонівська транслокація.
+Відповідь: A
+
+==================== ТЕМА 9 ====================
+Заняття № 9. Методи вивчення спадковості. Генеалогічний та близнюковий методи.
+
+1. A 10-year-old girl is admitted to the hospital because of a recurrent neurologic disorder. Her right arm and leg have become limp, and she is found to have lactic acidosis. Two months earlier, the girl had a grand mal seizure followed by cortical blindness with slow resolution. Muscle biopsy revealed ragged red muscle fibers and abnormal mitochondria. Which of the following pedigrees is most likely related to her disease?
+[РИСУНОК: родоводи A–E]
+A. Inheritance is likely to be a new mutation, but it may be a recessive feature that has missed several generations.
+B. Mitochondrial inheritance.
+C. Autosomal-recessive inheritance.
+D. X-linked recessive inheritance.
+E. X-linked dominant inheritance.
+1. 10-річна дівчинка госпіталізована в лікарню з приводу рецидивуючого неврологічного розладу. Відзначаються скованість її правої руки та кульгавість ноги, у неї виявлено молочнокислий ацидоз. Два місяці тому дівчинка мала великий епілептичний приступ, що перейшов у кіркову сліпоту з повільним розрішенням. Біопсія м'язів показала розірвані поперечно посмугувані м'язові волокна та патологічно змінені мітохондрії. Який тип успадкування відповідає цій хворобі?
+A. Успадкування, швидше за все, є новою мутацією, але може бути і рецесивною ознакою, яка не проявлялась протягом попередніх кількох поколінь.
+B. Мітохондріальне успадкування.
+C. Аутосомно-рецесивний тип.
+D. Х-зчеплений рецесивний тип.
+E. Х-зчеплений домінантний тип.
+Відповідь: B
+
+==================== ТЕМА 10 ====================
+Заняття № 10. ТЕМА: Хромосо… (назва теми на фото обрізана; хромосомні хвороби)
+
+1. A 26-year-old woman has produced two children with Down syndrome, and she has also had two miscarriages. Which of the following would be the best explanation?
+A. Her first cousin has Down syndrome.
+B. Her husband is 62 years old.
+C. She carries a reciprocal translocation involving 14 and 18 chromosomes.
+D. She carries a Robertsonian translocation involving 14 and 21 chromosomes.
+E. She was exposed to multiple x-rays as a child.
+1. 26-річна жінка народила двох дітей із синдромом Дауна і у неї, також, було два викидні. Що з наступного є найімовірнішим поясненням цього?
+A. Її двоюрідний брат має синдром Дауна.
+B. Її чоловікові 62 роки.
+C. Вона є носієм реципрокної транслокації між 14 і 18 хромосомами.
+D. Вона носій Робертсонівської транслокації між 14 і 21 хромосомами.
+E. У її дитинстві були численні рентгенівські випромінювання.
+Відповідь: D
+
+2. A woman brings her 16-year-old daughter to a physician because she has not yet begun menstruating. Although her parents are both 1.75 meters, the patient is 1.5 meters and has always been below the 50th percentile in height. Physical examination reveals no breast development. She has no problems in school and is of normal intelligence. What is the most likely underlying basis for her condition?
+A. A 45,X karyotype.
+B. A balanced reciprocal translocation.
+C. A balanced Robertsonian translocation.
+D. Two Barr bodies.
+E. Deletion of an imprinted locus.
+2. Жінка приводить свою 16 річну дочку до лікаря зі скаргами на відсутність менструації у неї. Незважаючи на те, що батьки мають ріст 1,75 см, пацієнтка ростом 1,5 см. Молочні залози у дівчини недорозвинені. У школі проблеми з навчанням відсутні, а її інтелектуальний розвиток у нормі. Що найімовірніше є основою такого стану у дівчинки?
+A. Каріотип 45, Х.
+B. Збалансована реципрокна транслокація.
+C. Збалансована Робертсонівська транслокація.
+D. Два тільця Барра.
+E. Делеція в ділянці імпринтингу.
+Відповідь: A
+
+3. A 5-year-old, mentally retarded boy is brought to the city from a rural community for evaluation. A careful history reveals mental retardation in a number of other family members, especially the males. Physical examination is remarkable for a long face with large ears, a large jaw, and bilateral enlargement of the testes. This presentation is suggestive of:
+A. Down syndrome.
+B. Edward's syndrome.
+C. Fragile X syndrome.
+D. Klinefelter syndrome.
+E. Turner syndrome.
+3. 5 річний, розумово-відсталий хлопчик направлений у місто для огляду. З анамнезу відомо, що у сім'ї дитини є кілька осіб із схожими порушеннями, переважно чоловічої статі. При фізичному огляді у дитини виявлено видовжене обличчя, великі вуха, великі щелепи, білатеральне збільшення яєчок. Для якої спадкової хвороби характерні вказані особливості?
+A. Синдром Дауна.
+B. Синдром Едвардса.
+C. Синдром ламкої Х хромосоми.
+D. Синдром Клайнфельтера.
+E. Синдром Тернера.
+Відповідь: C
+
+4. On physical examination, a newborn is found to have micrognathia, a prominent occiput, low-set ears, and rocker-bottom feet. There is very little mental development during the first months of life, and the infant dies of cardiac complications after 8 months. A complete karyotype of this child would show which of the following?
+A. 45, X.
+B. XXY.
+C. Trisomy 13.
+D. Trisomy 18.
+E. Trisomy 21.
+4. При фізичному огляді у новонародженого було виявлено мікрогнатію, виступаючу потилицю, низько посаджені вуха, нижні кінцівки у вигляді качалки. Протягом перших місяців життя спостерігалося затримка у розумовому розвитку, дитина померла у віці 8 місяців від серцево-судинних ускладнень. Вкажіть каріотип описаної дитини.
+A. 45, X.
+B. XXY.
+C. Трисомія 13.
+D. Трисомія 18.
+E. Трисомія 21.
+Відповідь: D
+
+5. Examination of a late aborted fetus reveals a small head, small eyes, prominent cleft lip and palate, 6 fingers on each hand, and dextrocardia. The developmental abnormalities noted in this fetus were probably due to which of the following?
+A. 5p-.
+B. 45, XO.
+C. Trisomy 13.
+D. Trisomy 18.
+E. Trisomy 21.
+5. При дослідженні пізнього абортивного матеріалу у плода виявлено маленьку голову, маленькі очі, добре виражені заячу губу та вовчу пащу, шість пальців на кожній руці, розташування серця з правого боку. З якими змінами хромосом пов'язане дане захворювання?
+A. 5p-.
+B. 45, X0.
+C. Трисомія за 13-ою хромосомою.
+D. Трисомія за 18-ою хромосомою.
+E. Трисомія за 21-ою хромосомою.
+Відповідь: C
+
+==================== ТЕМА 11 ====================
+Заняття № 11. Молекулярні хвороби. Біохімічний метод і ДНК-діагностика.
+
+1. A 17-year-old high-school student comes to the school health clinic. She has missed her last menstrual period and is worried about being pregnant. In the past history, it is noted that she has sickle cell trait and mild asthma but is otherwise healthy. She has never been pregnant before and is sexually active with one boyfriend. They use barrier contraception on an irregular basis. She reports that her boyfriend once told her that he too had sickle cell trait. She is determined to continue with the pregnancy if the urine pregnancy test turns out to be positive. Her main concern is whether her child will have sickle cell anemia. At this stage, it is appropriate to counsel her that in cases where both parents have sickle cell trait the risk of having a baby born with sickle cell anemia is which of the following?
+A. 5%.
+B. 25%.
+C. 50%.
+D. 75%.
+E. 100%.
+1. 17-річна школярка звернулася у шкільний медпункт із підозрою на вагітність, у зв'язку із відсутністю місячних. З анамнезу відомо, що вона мала ознаки серповидно-клітинної анемії та астму середньої важкості, але на даний час ці симптоми відсутні. Попередні вагітності заперечує, але відмічає що знаходиться у нерегулярних інтимних стосунках з хлопцем та використовує бар'єрні засоби контрацепції. Дівчина відмічає, що її хлопець згадував про наявність ознак серповидноклітинної анемії. Дівчина планує народжувати, але хоче знати, з якою ймовірністю можливий розвиток у її дитини серповидноклітинної анемії.
+A. 5%.
+B. 25%.
+C. 50%.
+D. 75%.
+E. 100%.
+Відповідь: B
+
+2. A previously normal child begins deteriorating developmentally at about 6 months of age. She is seen by an ophthalmologist because she no longer responds to visual stimuli. A cherry-red spot on the macula is noted on ophthalmologic examination. The enzyme that is deficient in this child normally carries out which of the following functions?
+A. Degradation of glycogen in muscle.
+B. Degradation of glycolipids in the brain.
+C. Degradation of mucopolysaccharides in bone marrow.
+D. Synthesis of glycoproteins in the liver.
+E. Synthesis of peptides in the spleen.
+2. Дитина, яка з народження розвивалася нормально, почала сильно відставати у розвитку в 6 місяців. Мати звернулася до офтальмолога, оскільки дитина перестала фіксувати погляд, не стежить за іграшками. Лікар виявив червону пляму, схожу на кісточку вишні, в мокулярній ділянці на очному дні. Вкажіть функцію ферменту, дефіцит якого було виявлено.
+A. Розщеплення глікогену у м'язах.
+B. Розщеплення гліколіпідів у мозку.
+C. Розщеплення мукополісахаридів у кістковому мозку.
+D. Синтез глікопротеїнів у печінці.
+E. Синтез пептидів у селезінці.
+Відповідь: B
+
+3. A 12-year-old boy has a particular genetic disease. His mother is a carrier of the mutated gene, but his father is not clinically affected and is not a carrier. The man has 4 siblings: a sister and a brother who are not clinically affected and are not carriers; a sister who is a carrier but is not clinically affected; and a brother who is clinically affected. This inheritance pattern is consistent with which of the following diseases?
+A. Alpha antitrypsin deficiency.
+B. Cystic fibrosis.
+C. Duchenne muscular dystrophy.
+D. Phenylketonuria.
+E. Tay-Sachs disease.
+3. 12-річний хлопець хворіє спадковою хворобою. Його мати є носієм мутантного гена, але батько здоровий і не є носієм гена. Чоловік має 4 родичів: сестру та брата, які здорові та не є носіями гена; сестру носійку патологічного гена та хворого брата. Для якої із перерахованих хвороб, характерний описаний тип успадкування?
+A. Дефіцит альфа1-антитрипсину.
+B. Муковісцидоз.
+C. Дистрофія Дюшена.
+D. Фенілкетонурія.
+E. Хвороба Тея-Сакса.
+Відповідь: C
+
+4. A newborn vomits after each feeding of milk-based formula and does not gain weight. Biochemical testing reveals a severe deficiency of galactose-1-phosphate uridyltransferase, consistent with homozygosity. If this condition goes untreated, which of the following is the likely outcome for this patient?
+A. Benign disease except for cataract formation.
+B. Chronic emphysema appearing in early adulthood.
+C. Chronic renal failure appearing in adolescence.
+D. Death in infancy.
+E. Gastrointestinal symptoms that remit with puberty.
+4. У новонародженого спостерігається блювота після кожного прийому молочної суміші та відставання у психічному та фізичному ровитку. Біохімічний аналіз виявив відсутність галактоз-1-фосфат уридилтрансферази, що вказує на гомозиготність за цим геном. Якщо не лікувати такий стан дитини, то до яких наслідків це може призвести?
+A. Доброякісна хвороба з розвитком катаракти.
+B. Хронічна емфізема, що проявляється у дорослих.
+C. Хронічна ниркова недостатність що проявляється у юнацькому віці.
+D. Смерть у грудному віці.
+E. Шлунково-кишкові розлади, що проявляються у пубертатному періоді.
+Відповідь: D
+
+5. 24-year-old woman with phenylketonuria (PKU) gives birth to her first child. Although there is no history of PKU in the father's family, the couple could not afford genetic testing of the father or consistent prenatal care. At birth, the child is small, microcephalic, and has elevated blood phenylalanine. What is the most likely explanation for this neonate's symptoms?
+A. Father is a carrier of PKU.
+B. Maternal translocation with unbalanced segregation in meiosis I.
+C. Maternal translocation with imbalanced segregation in meiosis II.
+D. Maternal uniparental disomy.
+E. Phenylalanine was not adequately restricted from the mother's diet during pregnancy.
+5. 24-річна жінка, що страждає на фенілкетонурію народила першу дитину. Незважаючи на те, що у родині батька випадки захворювання на фенілкетонурії відсутні, сім'я не має фінансової можливості пройти генетичне тестування та забезпечити належну пренатальну діагностику. Дитина народилася із зниженою масою тіла, мікроцефалією, із підвищеним рівнем фенілаланіну у крові. Яке можливе пояснення симптомів у дитини?
+A. Батько є носієм фенілкетонурії.
+B. Транслокація у матері що пов'язана із порушенням розходження хромосом у мейозі I.
+C. Транслокація у матері що пов'язана із порушенням розходження хромосом у мейозі II.
+D. Материнська дисомія.
+E. Фенілаланін не був повністю виключений із дієти матері під час вагітності.
+Відповідь: E
+
+6. A 2-year-old boy is diagnosed with a biochemical defect involving hexosaminidase A. The patient's condition would be most appropriately categorized as belonging to which of the following general classes of defects?
+A. Amino acidopathy.
+B. Gangliosidosis.
+C. Lipid metabolism.
+D. Mucopolysaccharidosis.
+E. Porphyria.
+6. У дворічного хлопчика діагностовано недостатність гексосамінази А. До якого типу метаболічних порушень належить вказаний дефект?
+A. Хвороби обміну амінокислот.
+B. Гангліозидози.
+C. Хвороби обміну ліпідів.
+D. Мукополісахаридоз.
+E. Порфірія.
+Відповідь: B
+
+7. An infant diagnosed with phenylketonuria would be expected to be deficient in which of the following non- essential amino acids, assuming that it is not obtained from dietary sources?
+A. Asparagine.
+B. Cysteine.
+C. Glutamine.
+D. Proline.
+E. Tyrosine.
+7. У дитини було діагностовано фенілкетонурію. Дефіцит якої замінної амінокислоти, спостерігається?
+A. Аспарагіну.
+B. Цистеїну.
+C. Глутаміну.
+D. Проліну.
+E. Тирозину.
+Відповідь: E
+
+8. A 20-year-old develops weakness accompanied by difficulty in relaxation that is most pronounced in the hands and feet. Muscle biopsy demonstrates prominent ring fibers, centrally located nuclei, chains of nuclei, and disorganized sarcoplasmic masses. This condition has been associated with a mutation on which of the following chromosomes?
+A. X.
+B. Y.
+C. 4.
+D. 5.
+E. 19.
+8. У 20-річного пацієнта розвинулась слабкість що супроводжувалась утрудненням релаксації м'язів переважно рук та ніг. М'язова біопсія показала виступаючі кільцеві нитки, ядра локалізовані в центрі клітини, спостерігаються ланцюги ядер, дизорганізація численних саркоплазм. В якій хромосомі відбулась мутація, що пов'язана з вищепереліченими особливостями?
+A. X.
+B. Y.
+C. 4.
+D. 5.
+E. 19.
+Відповідь: E
+
+9. A mother is informed that her daughter has an inherited disorder in which the administration of a "sugar-free" product that contains aspartame could be detrimental to her health. This patient most likely has which of the following genetic disorders?
+A. Hyperornithinemia.
+B. Hyperuricemia.
+C. Hypervalinemia.
+D. Phenylketonuria.
+E. Wilson disease.
+9. Мати була проінформована, що її дочка успадкувала хворобу, за якої вживання аспартам вмісних продуктів цукрозамінників, може впливати на її здоров'я. Яке спадкове захворювання має пацієнтка?
+A. Гіперорнітинемія.
+B. Гіперурікемія.
+C. Гіпервалінемія.
+D. Фенілкетунурія.
+E. Хвороба Вільсона.
+Відповідь: D
+
+==================== ТЕМА 12 ====================
+Заняття № 12. Узагальнення матеріалу з розділів «Біологічні особливості життєдіяльності людини» та «Організмовий рівень організації життя. Основи генетики людини».
+(тестів немає)

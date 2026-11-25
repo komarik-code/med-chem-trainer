@@ -6,7 +6,7 @@ import { useStore } from '../lib/store'
 import { progressStore, sessionStore } from '../lib/progress'
 import { MODES, poolFor, startSession } from '../lib/session'
 import { questionsWord } from '../lib/stats'
-import { splitTitle } from '../lib/titles'
+import { splitTitle, groupBySubject, resolveCategoryIds, subjectId, SUBJECT_PREFIX } from '../lib/titles'
 import type { Mode } from '../lib/types'
 import { ModeIcon, MODE_TONE } from '../components/ModeIcon'
 import { ConfirmDialog } from '../components/ConfirmDialog'
@@ -23,13 +23,14 @@ export function SetupPage() {
   const nav = useNavigate()
 
   const initialCat = params.get('cat')
-  const [cat, setCat] = useState<string | null>(initialCat && data.categories.some((c) => c.id === initialCat) ? initialCat : null)
+  const [cat, setCat] = useState<string | null>(initialCat && resolveCategoryIds(initialCat, data.categories) ? initialCat : null)
   const info = modeParam && modeParam in MODES ? MODES[modeParam as Mode] : null
   const [limit, setLimit] = useState<number | null>(info?.defaultLimit ?? null)
   const [confirmReplace, setConfirmReplace] = useState(false)
 
-  const categoryIds = cat ? [cat] : []
-  const pool = useMemo(() => (info ? poolFor({ mode: info.id, categoryIds: cat ? [cat] : [] }, data) : []), [info, cat, data, progress])
+  const idsOf = (c: string | null) => (c ? resolveCategoryIds(c, data.categories) ?? [] : [])
+  const categoryIds = idsOf(cat)
+  const pool = useMemo(() => (info ? poolFor({ mode: info.id, categoryIds: idsOf(cat) }, data) : []), [info, cat, data, progress])
   if (!info) return <Navigate to="/" replace />
 
   const effective = limit === null ? pool.length : Math.min(limit, pool.length)
@@ -40,7 +41,7 @@ export function SetupPage() {
   }
   const onStart = () => (active ? setConfirmReplace(true) : begin())
 
-  const countFor = (catId: string | null) => poolFor({ mode: info.id, categoryIds: catId ? [catId] : [] }, data).length
+  const countFor = (catId: string | null) => poolFor({ mode: info.id, categoryIds: idsOf(catId) }, data).length
 
   return (
     <div className="animate-in">
@@ -55,15 +56,17 @@ export function SetupPage() {
 
       <SectionTitle>Тема</SectionTitle>
       <div className="flex flex-col gap-2">
-        {[null, ...data.categories.map((c) => c.id)].map((id, idx) => {
-          const c = id ? data.categories.find((x) => x.id === id)! : null
+        {[null, ...groupBySubject(data.categories).flatMap((g) => [...(g.subject && g.items.length > 1 ? [subjectId(g.subject)] : []), ...g.items.map((c) => c.id)])].map((id, idx, all) => {
+          const isSubj = !!id && id.startsWith(SUBJECT_PREFIX)
+          const c = id && !isSubj ? data.categories.find((x) => x.id === id)! : null
           const n = countFor(id)
           const selected = cat === id
-          const subject = c ? splitTitle(c.title).subject : ''
-          const prev = idx > 1 ? splitTitle(data.categories[idx - 2].title).subject : null
+          const subjectOf = (x: string | null) => (!x ? null : x.startsWith(SUBJECT_PREFIX) ? x.slice(SUBJECT_PREFIX.length) : splitTitle(data.categories.find((y) => y.id === x)!.title).subject)
+          const subject = subjectOf(id)
+          const prev = idx > 0 ? subjectOf(all[idx - 1]) : null
           return (
             <Fragment key={id ?? 'all'}>
-            {c && subject !== prev && (
+            {id && subject !== prev && (
               <div className="mt-3 px-1 text-xs font-semibold tracking-wide text-ink-3 uppercase">{subject}</div>
             )}
             <button
@@ -76,7 +79,7 @@ export function SetupPage() {
               )}
             >
               <span className={cx('size-5 shrink-0 rounded-full border-2 transition', selected ? 'border-accent bg-accent shadow-[inset_0_0_0_3px_var(--surface)]' : 'border-ink-3/50')} />
-              <span className="min-w-0 flex-1 font-semibold">{c ? splitTitle(c.title).main : 'Усі теми разом'}</span>
+              <span className={cx('min-w-0 flex-1 font-semibold', isSubj && 'text-accent')}>{c ? splitTitle(c.title).main : isSubj ? 'Усі теми розділу' : 'Усі теми разом'}</span>
               <span className="shrink-0 text-sm text-ink-3 tabular-nums">{n}</span>
             </button>
             </Fragment>
@@ -111,7 +114,7 @@ export function SetupPage() {
           }
           action={
             (info.id === 'mistakes' || info.id === 'weak') && (
-              <Button onClick={() => nav(`/setup/learn${cat ? `?cat=${cat}` : ''}`, { replace: true })}>До навчання</Button>
+              <Button onClick={() => nav(`/setup/learn${cat ? `?cat=${encodeURIComponent(cat)}` : ''}`, { replace: true })}>До навчання</Button>
             )
           }
         />

@@ -1,0 +1,193 @@
+{
+ "id": "praktykum-01",
+ "title": "Медична біологія — практикум за темами (тема 1)",
+ "description": "Заняття № 1",
+ "questions": [
+  {
+   "id": "praktykum-01-b5eb91506c",
+   "number": 1,
+   "text": "A college student goes to a fraternity party and consumes large quantities of beer. The alcohol in the beer is metabolized by the liver, with almost half the alcohol being oxidized to acetaldehyde. In which of the following sites does this reaction occur?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Golgi bodies."
+    },
+    {
+     "id": "B",
+     "html": "Lysosomes."
+    },
+    {
+     "id": "C",
+     "html": "Mitochondrial matrix."
+    },
+    {
+     "id": "D",
+     "html": "Peroxisomes."
+    },
+    {
+     "id": "E",
+     "html": "Ribosomes."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-01-e1e4569c63",
+   "number": 1,
+   "text": "Студент коледжу на вечірці студентського братства випив багато пива. Алкоголь розщеплюється у печінці, частина його розщеплюється до ацетальдегіду. Де в клітині відбувається цей процес?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Апараті Гольджі."
+    },
+    {
+     "id": "B",
+     "html": "Лізосомах."
+    },
+    {
+     "id": "C",
+     "html": "Матриксі мітохондрій."
+    },
+    {
+     "id": "D",
+     "html": "Пероксисомах."
+    },
+    {
+     "id": "E",
+     "html": "Рибосомах."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-01-4beb71101c",
+   "number": 2,
+   "text": "A pathologist is examining microscope slides of a skin biopsy from a patient with malignant melanoma. The pathologist notes in the microscopic description of the report that almost all of the melanoma cells have very large, visible nucleoli. This finding specifically suggests that these cells are making large amounts of which of the following?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Cell surface markers."
+    },
+    {
+     "id": "B",
+     "html": "Golgi apparatus."
+    },
+    {
+     "id": "C",
+     "html": "Immunoglobulins."
+    },
+    {
+     "id": "D",
+     "html": "New DNA."
+    },
+    {
+     "id": "E",
+     "html": "Ribosomes."
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-01-2bb71b873a",
+   "number": 2,
+   "text": "Патологоанатом досліджував мікроскопічні препарати шкіри у пацієнта із злоякісною меланомою. У своєму описі лікар вказує, що під мікроскопом майже всі клітини пухлини мають дуже великі ядерця, які добре візуалізуються. Кількість яких структур збільшена у даному випадку?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Маркерів поверхні клітини."
+    },
+    {
+     "id": "B",
+     "html": "Апарату Гольджі."
+    },
+    {
+     "id": "C",
+     "html": "Імуноглобулінів."
+    },
+    {
+     "id": "D",
+     "html": "Нової ДНК."
+    },
+    {
+     "id": "E",
+     "html": "Рибосом."
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-01-82c69ca5a4",
+   "number": 3,
+   "text": "A 25-year-old man and his wife go to a fertility clinic for evaluation. His wife has no significant past medical history and is given a \"clean bill of health\". He has had bronchiectasis and a history of recurrent sinusitis, and was diagnosed with situs inversus as a child. He is found to be sterile. What is the most likely cause of his infertility?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Abnormal levels of sphingomyelinase."
+    },
+    {
+     "id": "B",
+     "html": "Abnormal structure of cilia."
+    },
+    {
+     "id": "C",
+     "html": "Fibrillin deficiency."
+    },
+    {
+     "id": "D",
+     "html": "47, XXY karyotype."
+    },
+    {
+     "id": "E",
+     "html": "Hexosaminidase A deficiency."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-01-8254702216",
+   "number": 3,
+   "text": "25-річний чоловік та його дружина звернулися у клініку для обстеження. Дружина здорова. З анамнезу відомо, що чоловік хворіє на бронхоектаз та рецидивуючий синусит, а у дитинстві у чоловіка виявили situs inversus (дзеркальне розміщення внутрішніх органів). Дослідженнями встановлено, що чоловік не може стати батьком. Яка ймовірна причина стерильності чоловіка?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Порушений вміст сфінгомієлінів."
+    },
+    {
+     "id": "B",
+     "html": "Порушення будови війок."
+    },
+    {
+     "id": "C",
+     "html": "Недостатність фібриліну."
+    },
+    {
+     "id": "D",
+     "html": "Каріотип 47, ХХУ."
+    },
+    {
+     "id": "E",
+     "html": "Недостатність гексамінідази А."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  }
+ ]
+}

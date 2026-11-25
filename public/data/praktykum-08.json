@@ -1,0 +1,317 @@
+{
+ "id": "praktykum-08",
+ "title": "Медична біологія — практикум за темами (тема 8)",
+ "description": "Мінливість, її форми та прояви.",
+ "questions": [
+  {
+   "id": "praktykum-08-41d3a13634",
+   "number": 1,
+   "text": "The severe form of alpha-1 antitrypsin deficiency is the result of a single nucleotide substitution that produces a single amino acid substitution. This is best described as a:",
+   "options": [
+    {
+     "id": "A",
+     "html": "Frameshift mutation."
+    },
+    {
+     "id": "B",
+     "html": "In-frame mutation."
+    },
+    {
+     "id": "C",
+     "html": "Missense mutation."
+    },
+    {
+     "id": "D",
+     "html": "Nonsense mutation."
+    },
+    {
+     "id": "E",
+     "html": "Splice-site mutation."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-08-499313e681",
+   "number": 1,
+   "text": "Важка форма дефіциту альфа-1 антитрипсину є результатом заміни одного нуклеотиду триплета, що призводить до заміни однієї амінокислоти. Це є прикладом:",
+   "options": [
+    {
+     "id": "A",
+     "html": "Фреймшит мутації."
+    },
+    {
+     "id": "B",
+     "html": "In-frame мутації."
+    },
+    {
+     "id": "C",
+     "html": "Міссенс мутації."
+    },
+    {
+     "id": "D",
+     "html": "Нонсенс-мутації."
+    },
+    {
+     "id": "E",
+     "html": "Мутації у сайті сплайсингу."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-08-5ac8a3915c",
+   "number": 2,
+   "text": "A couple has one son, who is age 7. Multiple attempts to have a second child have ended in miscarriages and spontaneous abortions. Karyotypes of the mother, the father, and the most recently aborted fetus are represented schematically below. What is the most likely explanation for the most recent pregnancy loss?<br><img src=\"data/img/praktykum-8-2.jpg\" alt=\"Рисунок\">",
+   "options": [
+    {
+     "id": "A",
+     "html": "Aneuploidy in the fetus."
+    },
+    {
+     "id": "B",
+     "html": "Fetus identified as a reciprocal translocation carrier."
+    },
+    {
+     "id": "C",
+     "html": "Nondisjunction during oogenesis in the mother."
+    },
+    {
+     "id": "D",
+     "html": "Partial monosomy and trisomy in the fetus."
+    },
+    {
+     "id": "E",
+     "html": "Unbalanced chromosomal material in the father."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-08-7f29587344",
+   "number": 2,
+   "text": "У пари є єдиний син 7-річного віку. Багаторазові спроби мати другу дитину закінчувались викиднями та самовільними абортами. Нижче схематично зображені каріотипи матері, батька та останнього абортивного матеріалу. Яке найбільш ймовірне пояснення спонтанного переривання вагітності?<br><img src=\"data/img/praktykum-8-2.jpg\" alt=\"Рисунок\">",
+   "options": [
+    {
+     "id": "A",
+     "html": "Анеуплоїдія у плода."
+    },
+    {
+     "id": "B",
+     "html": "Плід-носій реципрокної транслокації."
+    },
+    {
+     "id": "C",
+     "html": "Нерозходження хромосом під час овогенезу у матері."
+    },
+    {
+     "id": "D",
+     "html": "Часткова моносомія та трисомія у плода."
+    },
+    {
+     "id": "E",
+     "html": "Незбалансований хромосомний матеріал у батька."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-08-ac9cd435e7",
+   "number": 3,
+   "text": "A 38-year-old woman in her 15th week of pregnancy undergoes ultrasonography that reveals an increased area of nuchal transparency. Amniocentesis is recommended and performed at 16 weeks' gestation. The amniotic karyotype is 46,XYadd(18)(p.11.2), indicating additional chromosomal material on the short arm of one chromosome 18 at band 11.2. All other chromosomes are normal. What is the most likely cause of this fetal karyotype?",
+   "options": [
+    {
+     "id": "A",
+     "html": "A balanced reciprocal translocation in one of the parents."
+    },
+    {
+     "id": "B",
+     "html": "A balanced Robertsonian translocation in one of the parents."
+    },
+    {
+     "id": "C",
+     "html": "An isochromosome 18i(p) in one of the parents."
+    },
+    {
+     "id": "D",
+     "html": "Nondisjunction during meiosis 1 in one of the parents."
+    },
+    {
+     "id": "E",
+     "html": "Nondisjunction during meiosis 2 in one of the parents."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-08-b21a31c980",
+   "number": 3,
+   "text": "При проведенні ультрасонографії у 38-річної жінки на 15-му тижні вагітності, в ділянці потилиці у плода було виявлено збільшену зону прозорості. Рекомендовано та проведено амніоцентез на 16-му тижні вагітності. Амніотичний каріотип - 46,XYadd(18)(p.11.2), що вказує на наявність додаткового хромосомного матеріалу на короткому плечі однієї хромосоми 18 пари на смузі 11.2. Всі інші хромосоми нормальні. Яка найбільш вірогідна причина виникнення такого каріотипу плода?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Збалансована реципрокна транслокація в одного з батьків."
+    },
+    {
+     "id": "B",
+     "html": "Збалансована Робертсонівська транслокація в одного з батьків."
+    },
+    {
+     "id": "C",
+     "html": "Ізохромосома 18і (р) у одного з батьків."
+    },
+    {
+     "id": "D",
+     "html": "Нерозходження хромосом під час мейозу 1 у одного з батьків."
+    },
+    {
+     "id": "E",
+     "html": "Нерозходження хромосом під час мейозу 2 у одного з батьків."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-08-6c16a5e458",
+   "number": 4,
+   "text": "A scientist exposes a culture of a bacterium with minimal nutritional requirements to a chemical mutagen, then streaks out the bacteria on plates filled with a complex medium supplemented with all necessary nutrients. When the bacteria begin growing, she isolates individual colonies and tests each one for the ability to grow on a minimal medium. Cells derived from colonies unable to grow on a minimal medium are considered mutants, and their genome is sequenced. In one case, she finds that a 2-nucleotide segment of DNA has been deleted. This deletion would most likely give rise to which of the following?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Conservative mutation."
+    },
+    {
+     "id": "B",
+     "html": "Frameshift mutation."
+    },
+    {
+     "id": "C",
+     "html": "Missense mutation."
+    },
+    {
+     "id": "D",
+     "html": "Nonsense mutation."
+    },
+    {
+     "id": "E",
+     "html": "Silent mutation."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-08-fbd5f27bb7",
+   "number": 4,
+   "text": "Науковець виділила культуру бактерії, живлення якої здійснювалося на мінімальному поживному середовищі для виявлення дії хімічного мутагена. Потім було здійснено посів бактерій на середовищі з повноцінним вмістом поживних речовин. Коли колонія бактерій почала рости, науковець ізолювала окремі колонії та провела тестування кожної на можливість росту на середовищі із мінімальним вмістом нутрієнтів. Деякі клітини колонії, які не мали здатності рости на мінімальному поживному середовищі, розглядались як мутанти, і їх геном було секвеновано. Науковець виявила, що в даному випадку відбулась делеція 2-х нуклеотидів ДНК. Який вид мутації виявлено?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Консервативна мутація."
+    },
+    {
+     "id": "B",
+     "html": "Фреймшит мутація."
+    },
+    {
+     "id": "C",
+     "html": "Місенс мутація."
+    },
+    {
+     "id": "D",
+     "html": "Нонсенс мутація."
+    },
+    {
+     "id": "E",
+     "html": "Сайлент мутація."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-08-5ad4ce1106",
+   "number": 5,
+   "text": "A 26-year-old woman and her 29-year-old husband have been trying to have a child for the past 3 years. During this time the woman has had 5 spontaneous abortions. The karyotypes of the mother, father, and the most recently aborted fetus all contained 46 chromosomes, and all pairs were normal except for the pairs shown below. Which of the following events during spermatogenesis in the father is most likely to have produced the abnormal karyotype in the fetus?<br><img src=\"data/img/praktykum-8-5.jpg\" alt=\"Рисунок\">",
+   "options": [
+    {
+     "id": "A",
+     "html": "Adjacent segregation during meiosis."
+    },
+    {
+     "id": "B",
+     "html": "Alternate segregation during meiosis."
+    },
+    {
+     "id": "C",
+     "html": "A recombination event with paracentric inversion."
+    },
+    {
+     "id": "D",
+     "html": "A reciprocal translocation."
+    },
+    {
+     "id": "E",
+     "html": "A robertsonian translocation."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-08-45b0a090ed",
+   "number": 5,
+   "text": "26 річна жінка та її 29 річний чоловік намагаються зачати дитину протягом 3 років. Впродовж цього часу у жінки було 5 викиднів. Каріотип матері, батька, та одного з останніх абортованого плоду представлений 46 хромосомами. Всі пари хромосом були нормальними, за винятком пар, зображених на малюнку. Котрі з перерахованих порушень сперматогенезу є найбільш ймовірною причиною порушень каріотипу у плоду?<br><img src=\"data/img/praktykum-8-5.jpg\" alt=\"Рисунок\">",
+   "options": [
+    {
+     "id": "A",
+     "html": "Розходження гомологічних хромосом під час мейозу."
+    },
+    {
+     "id": "B",
+     "html": "Альтернативна сегрегація хромосом під час мейозу."
+    },
+    {
+     "id": "C",
+     "html": "Рекомбінація з парацентричною інверсією."
+    },
+    {
+     "id": "D",
+     "html": "Реципрокна транслокація."
+    },
+    {
+     "id": "E",
+     "html": "Робертсонівська транслокація."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  }
+ ]
+}

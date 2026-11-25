@@ -1,0 +1,69 @@
+{
+ "id": "praktykum-09",
+ "title": "Медична біологія — практикум за темами (тема 9)",
+ "description": "Методи вивчення спадковості. Генеалогічний та близнюковий методи.",
+ "questions": [
+  {
+   "id": "praktykum-09-5d5fb26817",
+   "number": 1,
+   "text": "A 10-year-old girl is admitted to the hospital because of a recurrent neurologic disorder. Her right arm and leg have become limp, and she is found to have lactic acidosis. Two months earlier, the girl had a grand mal seizure followed by cortical blindness with slow resolution. Muscle biopsy revealed ragged red muscle fibers and abnormal mitochondria. Which of the following pedigrees is most likely related to her disease?<br><img src=\"data/img/praktykum-9-1.jpg\" alt=\"Рисунок\">",
+   "options": [
+    {
+     "id": "A",
+     "html": "Inheritance is likely to be a new mutation, but it may be a recessive feature that has missed several generations."
+    },
+    {
+     "id": "B",
+     "html": "Mitochondrial inheritance."
+    },
+    {
+     "id": "C",
+     "html": "Autosomal-recessive inheritance."
+    },
+    {
+     "id": "D",
+     "html": "X-linked recessive inheritance."
+    },
+    {
+     "id": "E",
+     "html": "X-linked dominant inheritance."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-09-682ef8a1b2",
+   "number": 1,
+   "text": "10-річна дівчинка госпіталізована в лікарню з приводу рецидивуючого неврологічного розладу. Відзначаються скованість її правої руки та кульгавість ноги, у неї виявлено молочнокислий ацидоз. Два місяці тому дівчинка мала великий епілептичний приступ, що перейшов у кіркову сліпоту з повільним розрішенням. Біопсія м'язів показала розірвані поперечно посмугувані м'язові волокна та патологічно змінені мітохондрії. Який тип успадкування відповідає цій хворобі?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Успадкування, швидше за все, є новою мутацією, але може бути і рецесивною ознакою, яка не проявлялась протягом попередніх кількох поколінь."
+    },
+    {
+     "id": "B",
+     "html": "Мітохондріальне успадкування."
+    },
+    {
+     "id": "C",
+     "html": "Аутосомно-рецесивний тип."
+    },
+    {
+     "id": "D",
+     "html": "Х-зчеплений рецесивний тип."
+    },
+    {
+     "id": "E",
+     "html": "Х-зчеплений домінантний тип."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  }
+ ]
+}

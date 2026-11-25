@@ -1,0 +1,565 @@
+{
+ "id": "praktykum-11",
+ "title": "Медична біологія — практикум за темами (тема 11)",
+ "description": "Молекулярні хвороби. Біохімічний метод і ДНК-діагностика.",
+ "questions": [
+  {
+   "id": "praktykum-11-d69217f4b2",
+   "number": 1,
+   "text": "A 17-year-old high-school student comes to the school health clinic. She has missed her last menstrual period and is worried about being pregnant. In the past history, it is noted that she has sickle cell trait and mild asthma but is otherwise healthy. She has never been pregnant before and is sexually active with one boyfriend. They use barrier contraception on an irregular basis. She reports that her boyfriend once told her that he too had sickle cell trait. She is determined to continue with the pregnancy if the urine pregnancy test turns out to be positive. Her main concern is whether her child will have sickle cell anemia. At this stage, it is appropriate to counsel her that in cases where both parents have sickle cell trait the risk of having a baby born with sickle cell anemia is which of the following?",
+   "options": [
+    {
+     "id": "A",
+     "html": "5%."
+    },
+    {
+     "id": "B",
+     "html": "25%."
+    },
+    {
+     "id": "C",
+     "html": "50%."
+    },
+    {
+     "id": "D",
+     "html": "75%."
+    },
+    {
+     "id": "E",
+     "html": "100%."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-fff1b6e42f",
+   "number": 1,
+   "text": "17-річна школярка звернулася у шкільний медпункт із підозрою на вагітність, у зв'язку із відсутністю місячних. З анамнезу відомо, що вона мала ознаки серповидно-клітинної анемії та астму середньої важкості, але на даний час ці симптоми відсутні. Попередні вагітності заперечує, але відмічає що знаходиться у нерегулярних інтимних стосунках з хлопцем та використовує бар'єрні засоби контрацепції. Дівчина відмічає, що її хлопець згадував про наявність ознак серповидноклітинної анемії. Дівчина планує народжувати, але хоче знати, з якою ймовірністю можливий розвиток у її дитини серповидноклітинної анемії.",
+   "options": [
+    {
+     "id": "A",
+     "html": "5%."
+    },
+    {
+     "id": "B",
+     "html": "25%."
+    },
+    {
+     "id": "C",
+     "html": "50%."
+    },
+    {
+     "id": "D",
+     "html": "75%."
+    },
+    {
+     "id": "E",
+     "html": "100%."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-8894949a07",
+   "number": 2,
+   "text": "A previously normal child begins deteriorating developmentally at about 6 months of age. She is seen by an ophthalmologist because she no longer responds to visual stimuli. A cherry-red spot on the macula is noted on ophthalmologic examination. The enzyme that is deficient in this child normally carries out which of the following functions?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Degradation of glycogen in muscle."
+    },
+    {
+     "id": "B",
+     "html": "Degradation of glycolipids in the brain."
+    },
+    {
+     "id": "C",
+     "html": "Degradation of mucopolysaccharides in bone marrow."
+    },
+    {
+     "id": "D",
+     "html": "Synthesis of glycoproteins in the liver."
+    },
+    {
+     "id": "E",
+     "html": "Synthesis of peptides in the spleen."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-d6b5ba77b3",
+   "number": 2,
+   "text": "Дитина, яка з народження розвивалася нормально, почала сильно відставати у розвитку в 6 місяців. Мати звернулася до офтальмолога, оскільки дитина перестала фіксувати погляд, не стежить за іграшками. Лікар виявив червону пляму, схожу на кісточку вишні, в мокулярній ділянці на очному дні. Вкажіть функцію ферменту, дефіцит якого було виявлено.",
+   "options": [
+    {
+     "id": "A",
+     "html": "Розщеплення глікогену у м'язах."
+    },
+    {
+     "id": "B",
+     "html": "Розщеплення гліколіпідів у мозку."
+    },
+    {
+     "id": "C",
+     "html": "Розщеплення мукополісахаридів у кістковому мозку."
+    },
+    {
+     "id": "D",
+     "html": "Синтез глікопротеїнів у печінці."
+    },
+    {
+     "id": "E",
+     "html": "Синтез пептидів у селезінці."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-1955f314b2",
+   "number": 3,
+   "text": "A 12-year-old boy has a particular genetic disease. His mother is a carrier of the mutated gene, but his father is not clinically affected and is not a carrier. The man has 4 siblings: a sister and a brother who are not clinically affected and are not carriers; a sister who is a carrier but is not clinically affected; and a brother who is clinically affected. This inheritance pattern is consistent with which of the following diseases?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Alpha antitrypsin deficiency."
+    },
+    {
+     "id": "B",
+     "html": "Cystic fibrosis."
+    },
+    {
+     "id": "C",
+     "html": "Duchenne muscular dystrophy."
+    },
+    {
+     "id": "D",
+     "html": "Phenylketonuria."
+    },
+    {
+     "id": "E",
+     "html": "Tay-Sachs disease."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-bd6c74c273",
+   "number": 3,
+   "text": "12-річний хлопець хворіє спадковою хворобою. Його мати є носієм мутантного гена, але батько здоровий і не є носієм гена. Чоловік має 4 родичів: сестру та брата, які здорові та не є носіями гена; сестру носійку патологічного гена та хворого брата. Для якої із перерахованих хвороб, характерний описаний тип успадкування?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Дефіцит альфа1-антитрипсину."
+    },
+    {
+     "id": "B",
+     "html": "Муковісцидоз."
+    },
+    {
+     "id": "C",
+     "html": "Дистрофія Дюшена."
+    },
+    {
+     "id": "D",
+     "html": "Фенілкетонурія."
+    },
+    {
+     "id": "E",
+     "html": "Хвороба Тея-Сакса."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-92f3c9a711",
+   "number": 4,
+   "text": "A newborn vomits after each feeding of milk-based formula and does not gain weight. Biochemical testing reveals a severe deficiency of galactose-1-phosphate uridyltransferase, consistent with homozygosity. If this condition goes untreated, which of the following is the likely outcome for this patient?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Benign disease except for cataract formation."
+    },
+    {
+     "id": "B",
+     "html": "Chronic emphysema appearing in early adulthood."
+    },
+    {
+     "id": "C",
+     "html": "Chronic renal failure appearing in adolescence."
+    },
+    {
+     "id": "D",
+     "html": "Death in infancy."
+    },
+    {
+     "id": "E",
+     "html": "Gastrointestinal symptoms that remit with puberty."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-3979512b74",
+   "number": 4,
+   "text": "У новонародженого спостерігається блювота після кожного прийому молочної суміші та відставання у психічному та фізичному ровитку. Біохімічний аналіз виявив відсутність галактоз-1-фосфат уридилтрансферази, що вказує на гомозиготність за цим геном. Якщо не лікувати такий стан дитини, то до яких наслідків це може призвести?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Доброякісна хвороба з розвитком катаракти."
+    },
+    {
+     "id": "B",
+     "html": "Хронічна емфізема, що проявляється у дорослих."
+    },
+    {
+     "id": "C",
+     "html": "Хронічна ниркова недостатність що проявляється у юнацькому віці."
+    },
+    {
+     "id": "D",
+     "html": "Смерть у грудному віці."
+    },
+    {
+     "id": "E",
+     "html": "Шлунково-кишкові розлади, що проявляються у пубертатному періоді."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-a68eb8bd19",
+   "number": 5,
+   "text": "24-year-old woman with phenylketonuria (PKU) gives birth to her first child. Although there is no history of PKU in the father's family, the couple could not afford genetic testing of the father or consistent prenatal care. At birth, the child is small, microcephalic, and has elevated blood phenylalanine. What is the most likely explanation for this neonate's symptoms?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Father is a carrier of PKU."
+    },
+    {
+     "id": "B",
+     "html": "Maternal translocation with unbalanced segregation in meiosis I."
+    },
+    {
+     "id": "C",
+     "html": "Maternal translocation with imbalanced segregation in meiosis II."
+    },
+    {
+     "id": "D",
+     "html": "Maternal uniparental disomy."
+    },
+    {
+     "id": "E",
+     "html": "Phenylalanine was not adequately restricted from the mother's diet during pregnancy."
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-7ca3b39dbf",
+   "number": 5,
+   "text": "24-річна жінка, що страждає на фенілкетонурію народила першу дитину. Незважаючи на те, що у родині батька випадки захворювання на фенілкетонурії відсутні, сім'я не має фінансової можливості пройти генетичне тестування та забезпечити належну пренатальну діагностику. Дитина народилася із зниженою масою тіла, мікроцефалією, із підвищеним рівнем фенілаланіну у крові. Яке можливе пояснення симптомів у дитини?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Батько є носієм фенілкетонурії."
+    },
+    {
+     "id": "B",
+     "html": "Транслокація у матері що пов'язана із порушенням розходження хромосом у мейозі I."
+    },
+    {
+     "id": "C",
+     "html": "Транслокація у матері що пов'язана із порушенням розходження хромосом у мейозі II."
+    },
+    {
+     "id": "D",
+     "html": "Материнська дисомія."
+    },
+    {
+     "id": "E",
+     "html": "Фенілаланін не був повністю виключений із дієти матері під час вагітності."
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-0e1a8d900f",
+   "number": 6,
+   "text": "A 2-year-old boy is diagnosed with a biochemical defect involving hexosaminidase A. The patient's condition would be most appropriately categorized as belonging to which of the following general classes of defects?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Amino acidopathy."
+    },
+    {
+     "id": "B",
+     "html": "Gangliosidosis."
+    },
+    {
+     "id": "C",
+     "html": "Lipid metabolism."
+    },
+    {
+     "id": "D",
+     "html": "Mucopolysaccharidosis."
+    },
+    {
+     "id": "E",
+     "html": "Porphyria."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-bac0494662",
+   "number": 6,
+   "text": "У дворічного хлопчика діагностовано недостатність гексосамінази А. До якого типу метаболічних порушень належить вказаний дефект?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Хвороби обміну амінокислот."
+    },
+    {
+     "id": "B",
+     "html": "Гангліозидози."
+    },
+    {
+     "id": "C",
+     "html": "Хвороби обміну ліпідів."
+    },
+    {
+     "id": "D",
+     "html": "Мукополісахаридоз."
+    },
+    {
+     "id": "E",
+     "html": "Порфірія."
+    }
+   ],
+   "correct": [
+    "B"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-8a5018cd7a",
+   "number": 7,
+   "text": "An infant diagnosed with phenylketonuria would be expected to be deficient in which of the following non- essential amino acids, assuming that it is not obtained from dietary sources?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Asparagine."
+    },
+    {
+     "id": "B",
+     "html": "Cysteine."
+    },
+    {
+     "id": "C",
+     "html": "Glutamine."
+    },
+    {
+     "id": "D",
+     "html": "Proline."
+    },
+    {
+     "id": "E",
+     "html": "Tyrosine."
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-50905c84d0",
+   "number": 7,
+   "text": "У дитини було діагностовано фенілкетонурію. Дефіцит якої замінної амінокислоти, спостерігається?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Аспарагіну."
+    },
+    {
+     "id": "B",
+     "html": "Цистеїну."
+    },
+    {
+     "id": "C",
+     "html": "Глутаміну."
+    },
+    {
+     "id": "D",
+     "html": "Проліну."
+    },
+    {
+     "id": "E",
+     "html": "Тирозину."
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-d2d5acf268",
+   "number": 8,
+   "text": "A 20-year-old develops weakness accompanied by difficulty in relaxation that is most pronounced in the hands and feet. Muscle biopsy demonstrates prominent ring fibers, centrally located nuclei, chains of nuclei, and disorganized sarcoplasmic masses. This condition has been associated with a mutation on which of the following chromosomes?",
+   "options": [
+    {
+     "id": "A",
+     "html": "X."
+    },
+    {
+     "id": "B",
+     "html": "Y."
+    },
+    {
+     "id": "C",
+     "html": "4."
+    },
+    {
+     "id": "D",
+     "html": "5."
+    },
+    {
+     "id": "E",
+     "html": "19."
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-a3eb3f73a5",
+   "number": 8,
+   "text": "У 20-річного пацієнта розвинулась слабкість що супроводжувалась утрудненням релаксації м'язів переважно рук та ніг. М'язова біопсія показала виступаючі кільцеві нитки, ядра локалізовані в центрі клітини, спостерігаються ланцюги ядер, дизорганізація численних саркоплазм. В якій хромосомі відбулась мутація, що пов'язана з вищепереліченими особливостями?",
+   "options": [
+    {
+     "id": "A",
+     "html": "X."
+    },
+    {
+     "id": "B",
+     "html": "Y."
+    },
+    {
+     "id": "C",
+     "html": "4."
+    },
+    {
+     "id": "D",
+     "html": "5."
+    },
+    {
+     "id": "E",
+     "html": "19."
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-9d0a6a3edd",
+   "number": 9,
+   "text": "A mother is informed that her daughter has an inherited disorder in which the administration of a \"sugar-free\" product that contains aspartame could be detrimental to her health. This patient most likely has which of the following genetic disorders?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Hyperornithinemia."
+    },
+    {
+     "id": "B",
+     "html": "Hyperuricemia."
+    },
+    {
+     "id": "C",
+     "html": "Hypervalinemia."
+    },
+    {
+     "id": "D",
+     "html": "Phenylketonuria."
+    },
+    {
+     "id": "E",
+     "html": "Wilson disease."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-11-59f3cb4fdf",
+   "number": 9,
+   "text": "Мати була проінформована, що її дочка успадкувала хворобу, за якої вживання аспартам вмісних продуктів цукрозамінників, може впливати на її здоров'я. Яке спадкове захворювання має пацієнтка?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Гіперорнітинемія."
+    },
+    {
+     "id": "B",
+     "html": "Гіперурікемія."
+    },
+    {
+     "id": "C",
+     "html": "Гіпервалінемія."
+    },
+    {
+     "id": "D",
+     "html": "Фенілкетунурія."
+    },
+    {
+     "id": "E",
+     "html": "Хвороба Вільсона."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  }
+ ]
+}

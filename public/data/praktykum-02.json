@@ -1,0 +1,131 @@
+{
+ "id": "praktykum-02",
+ "title": "Медична біологія — практикум за темами (тема 2)",
+ "description": "Ядро еукаріотичної клітини. Морфологія хромосом. Каріотип людини. Характеристика нуклеїнових кислот. Будова гена про- та еукаріотів. Гени структурні, регуляторні, тРНК, рРНК. Репарація ДНК.",
+ "questions": [
+  {
+   "id": "praktykum-02-d2870c349f",
+   "number": 1,
+   "text": "A lethal mutation occurs in a bacterium, rendering it incapable of replicating its chromosome. Because of this mutation, DNA synthesis produces many short fragments of DNA that have RNA sequences at their 5' ends. The mutation is most likely in a gene encoding which of the following?",
+   "options": [
+    {
+     "id": "A",
+     "html": "DNA gyrase."
+    },
+    {
+     "id": "B",
+     "html": "DNA helicase."
+    },
+    {
+     "id": "C",
+     "html": "DNAligase."
+    },
+    {
+     "id": "D",
+     "html": "DNA polymerase I."
+    },
+    {
+     "id": "E",
+     "html": "Primase."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-02-a6439c2473",
+   "number": 1,
+   "text": "У бактерії сталася летальна мутація, наслідком якої є нездатність реплікації бактеріальної хромосоми. Результатом цієї мутації під час реплікації ДНК є утворення великої кількості коротких фрагментів ДНК, що містять фрагменти РНК у їх 5' кінці. Яку молекулу кодує ген, де відбулася мутація?",
+   "options": [
+    {
+     "id": "A",
+     "html": "ДНК гіразу."
+    },
+    {
+     "id": "B",
+     "html": "ДНК геліказу."
+    },
+    {
+     "id": "C",
+     "html": "ДНК лігазу."
+    },
+    {
+     "id": "D",
+     "html": "ДНК полімеразу I."
+    },
+    {
+     "id": "E",
+     "html": "Праймазу."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-02-cc53d6c754",
+   "number": 2,
+   "text": "A 45-year-old man is diagnosed with cancer of the proximal portion of the colon. His father died of colon cancer at the age of 52. He has 3 siblings. His 55-year-old brother has not been diagnosed with cancer, but his 57-year-old sister has an endometrial carcinoma, and his other sister died of ovarian cancer. A diagnosis of hereditary nonpolyposis colorectal cancer (HNPCC) is made. Which of the following types of mutations most likely occurred in this family?",
+   "options": [
+    {
+     "id": "A",
+     "html": "A mutation causing defects in the mismatch repair system."
+    },
+    {
+     "id": "B",
+     "html": "A point mutation in the gene coding for an excision exonuclease."
+    },
+    {
+     "id": "C",
+     "html": "A reciprocal translocation between chromosomes 8 and 14."
+    },
+    {
+     "id": "D",
+     "html": "Associated with the Epstein-Barr virus."
+    },
+    {
+     "id": "E",
+     "html": "Loss of the retinoblastoma (RB) tumor suppressor gene."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-02-ce036965a3",
+   "number": 2,
+   "text": "У 45-річного чоловіка діагностовано рак проксимального відділу товстої кишки. Його батько помер від цієї ж хвороби у віці 52 роки. Він має трьох родичів. Його 55 річний старший брат, здоровий, а його 57–річна старша сестра має карциному ендометрію, а інша сестра померла від раку яєчника. Був встановлений спадковий неполіпозний колоректальний рак. Яка із перерахованих мутацій найбільш ймовірно спостерігається у цій сім'ї?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Мутація, що викликає дефекти у системі репарації."
+    },
+    {
+     "id": "B",
+     "html": "Точкова мутація гена, що кодує вирізаючу ендонуклеазу."
+    },
+    {
+     "id": "C",
+     "html": "Реципрокна транслокація між 8 і 14 хромосомами."
+    },
+    {
+     "id": "D",
+     "html": "Пов'язана із вірусом Епштейна-Барра."
+    },
+    {
+     "id": "E",
+     "html": "Втрата пухлинного супресора гена ретинобластоми."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  }
+ ]
+}

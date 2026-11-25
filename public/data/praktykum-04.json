@@ -1,0 +1,131 @@
+{
+ "id": "praktykum-04",
+ "title": "Медична біологія — практикум за темами (тема 4)",
+ "description": "Життєвий цикл клітини. Поділ клітин. Гаметогенез.",
+ "questions": [
+  {
+   "id": "praktykum-04-1c37645b9f",
+   "number": 1,
+   "text": "Boy-and-girl twins both begin to undergo puberty at age 14. In the development of their reproductive systems, which of the following characteristics is most similar for their respective spermatogenesis and oogenesis?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Age at which meiosis begins."
+    },
+    {
+     "id": "B",
+     "html": "Amount of cytoplasm retained."
+    },
+    {
+     "id": "C",
+     "html": "DNA replication during meiosis."
+    },
+    {
+     "id": "D",
+     "html": "Length of prophase I."
+    },
+    {
+     "id": "E",
+     "html": "Transmission to fetus of mitochondrial DNA."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-04-ac19ce737c",
+   "number": 1,
+   "text": "У двійнят, хлопчика та дівчинки, у віці 14 років розпочався процес статевого дозрівання. Яка із наведених нижче характеристик їх репродуктивної системи є спільною для сперматогенезу та овогенезу?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Вік, у якому починається мейотичні поділи клітин."
+    },
+    {
+     "id": "B",
+     "html": "Кількість цитоплазми у новоутворених клітинах не змінюється."
+    },
+    {
+     "id": "C",
+     "html": "Реплікація ДНК під час мейозу."
+    },
+    {
+     "id": "D",
+     "html": "Тривалість профази I."
+    },
+    {
+     "id": "E",
+     "html": "Передача плоду мітохондріальної ДНК."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-04-7bcf940698",
+   "number": 2,
+   "text": "An infant is evaluated for cognitive and physical birth defects. The geneticist suspects a rare genetic disorder that leads to gene duplication due to unequal crossing over during meiosis. This abnormality would mostly likely occur during the division of which of the following cells?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Primary spermatocytes."
+    },
+    {
+     "id": "B",
+     "html": "Secondary spermatocytes."
+    },
+    {
+     "id": "C",
+     "html": "Spermatids."
+    },
+    {
+     "id": "D",
+     "html": "Spermatogonia."
+    },
+    {
+     "id": "E",
+     "html": "Spermatozoa."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-04-6ac910f361",
+   "number": 2,
+   "text": "Лікар – генетик оглядає дитину з когнітивними та фізичними вродженими вадами. Він підозрює рідкісне спадкове захворювання, яке виникло внаслідок подвоєння генів, що в свою чергу є наслідком нерівномірного розходження хромосом під час мейозу. Під час поділу яких із наступних клітин, скоріше за все, відбудуться такі порушення?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Первинних сперматоцитів."
+    },
+    {
+     "id": "B",
+     "html": "Вторинних сперматоцитів."
+    },
+    {
+     "id": "C",
+     "html": "Сперматид."
+    },
+    {
+     "id": "D",
+     "html": "Сперматогоній."
+    },
+    {
+     "id": "E",
+     "html": "Сперматозоїдів."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  }
+ ]
+}

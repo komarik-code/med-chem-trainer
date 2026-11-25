@@ -1,18 +1,19 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { PlayCircle, Trash2 } from 'lucide-react'
+import { ChevronDown, Dna, FlaskConical, Play, PlayCircle, Trash2 } from 'lucide-react'
 import { useQuizData } from '../lib/data'
 import { useStore } from '../lib/store'
 import { progressStore, sessionStore } from '../lib/progress'
 import { aggregate, percent, plural } from '../lib/stats'
-import { MODES, MODE_ORDER, abandonSession, categoryLabel } from '../lib/session'
+import { MODES, MODE_ORDER, abandonSession, categoryLabel, startSession } from '../lib/session'
 import { CategoryCard } from '../components/CategoryCard'
-import { groupBySubject } from '../lib/titles'
+import { groupBySubject, isBiology, subjectId } from '../lib/titles'
+import type { Category, ProgressData } from '../lib/types'
 import { ModeIcon, MODE_TONE } from '../components/ModeIcon'
 import { ConfirmDialog } from '../components/ConfirmDialog'
 import { StreakChip } from '../components/Streak'
 import { BackupReminder } from '../components/BackupReminder'
-import { Card, ProgressRing, SectionTitle, StatTile, cx } from '../components/ui'
+import { Card, ProgressBar, ProgressRing, SectionTitle, StatTile, cx } from '../components/ui'
 
 export function HomePage() {
   const data = useQuizData()
@@ -106,16 +107,12 @@ export function HomePage() {
         })}
       </div>
 
-      {groupBySubject(data.categories).map((g) => (
-        <section key={g.subject}>
-          <SectionTitle>{g.subject || 'Теми'}</SectionTitle>
-          <div className="flex flex-col gap-3">
-            {g.items.map((c) => (
-              <CategoryCard key={c.id} category={c} progress={progress} index={data.categories.indexOf(c)} />
-            ))}
-          </div>
-        </section>
-      ))}
+      <SectionTitle>Розділи</SectionTitle>
+      <div className="flex flex-col gap-3">
+        {groupBySubject(data.categories).map((g) => (
+          <SubjectSection key={g.subject} subject={g.subject || 'Теми'} items={g.items} progress={progress} allCategories={data.categories} hasActive={!!active} onStart={(ids) => { if (startSession({ mode: 'all', categoryIds: ids, limit: null }, data)) nav('/quiz') }} />
+        ))}
+      </div>
 
       <ConfirmDialog
         open={confirmDiscard}
@@ -137,5 +134,80 @@ export function HomePage() {
         onCancel={() => setConfirmDiscard(false)}
       />
     </div>
+  )
+}
+
+const OPEN_KEY = 'home-open-sections'
+
+function readOpen(): string[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(OPEN_KEY) ?? '[]')
+    return Array.isArray(v) ? v : []
+  } catch {
+    return []
+  }
+}
+
+/** Розділ (предмет) на головній — згортається, стан пам'ятається між візитами */
+function SubjectSection({ subject, items, progress, allCategories, hasActive, onStart }: { subject: string; items: Category[]; progress: ProgressData; allCategories: Category[]; hasActive: boolean; onStart: (ids: string[]) => void }) {
+  const [confirm, setConfirm] = useState(false)
+  const start = () => (hasActive ? setConfirm(true) : onStart(items.map((c) => c.id)))
+  const [open, setOpen] = useState(() => readOpen().includes(subject))
+  const a = aggregate(items.flatMap((c) => c.questions), progress)
+  const toggle = () => {
+    const next = !open
+    setOpen(next)
+    const list = readOpen().filter((s) => s !== subject)
+    localStorage.setItem(OPEN_KEY, JSON.stringify(next ? [...list, subject] : list))
+  }
+  const bio = isBiology(subject)
+
+  return (
+    <section>
+      <Card className={cx('p-4', open && 'border-accent/40')}>
+        <button type="button" onClick={toggle} aria-expanded={open} className="flex w-full items-center gap-3 text-left">
+          <div className={cx('grid size-11 shrink-0 place-items-center rounded-2xl', bio ? 'bg-[#138a7a1a] text-[#138a7a]' : 'bg-[#5b5bd61a] text-[#5b5bd6]')}>
+            {bio ? <Dna className="size-5" /> : <FlaskConical className="size-5" />}
+          </div>
+          <div className="min-w-0 flex-1">
+            <h3 className="text-[16px] leading-snug font-bold">{subject}</h3>
+            <div className="text-sm text-ink-3">
+              {items.length} {plural(items.length, 'тема', 'теми', 'тем')} · {a.total} {plural(a.total, 'питання', 'питання', 'питань')} · пройдено {percent(a.seen, a.total)}%
+            </div>
+          </div>
+          <ChevronDown className={cx('size-5 shrink-0 text-ink-3 transition-transform duration-200', open && 'rotate-180')} />
+        </button>
+        <ProgressBar className="mt-3 h-1.5" value={a.total ? a.seen / a.total : 0} />
+        <button type="button" onClick={start} className="mt-3 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-accent px-4 text-sm font-semibold text-accent-ink transition active:scale-[0.98]">
+          <Play className="size-4" /> Пройти весь розділ · {a.total} {plural(a.total, 'питання', 'питання', 'питань')}
+        </button>
+      </Card>
+      <ConfirmDialog
+        open={confirm}
+        title="Почати новий тест?"
+        text="Незавершений тест буде скасовано. Відповіді, які вже перевірені, залишаться в статистиці."
+        confirmLabel="Почати"
+        cancelLabel="Залишити"
+        onConfirm={() => {
+          setConfirm(false)
+          onStart(items.map((c) => c.id))
+        }}
+        onCancel={() => setConfirm(false)}
+      />
+      {open && (
+        <div className="mt-3 flex flex-col gap-3 border-l-2 border-line/60 pl-3">
+          {items.length > 1 && (
+            <CategoryCard
+              category={{ id: subjectId(subject), title: `${subject} (Усі теми разом)`, description: '', count: items.reduce((n, c) => n + c.count, 0), file: '', questions: items.flatMap((c) => c.questions) }}
+              progress={progress}
+              index={0}
+            />
+          )}
+          {items.map((c) => (
+            <CategoryCard key={c.id} category={c} progress={progress} index={allCategories.indexOf(c)} />
+          ))}
+        </div>
+      )}
+    </section>
   )
 }

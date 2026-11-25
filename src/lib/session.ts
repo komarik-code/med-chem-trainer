@@ -1,6 +1,7 @@
 import type { QuizData } from './data'
 import { addSessionSummary, lastResultStore, progressStore, recordAnswers, recordFullTest, sessionStore } from './progress'
 import { weaknessScore } from './stats'
+import { splitTitle } from './titles'
 import type { ActiveSession, Mode, Question, SessionConfig } from './types'
 
 export interface ModeInfo {
@@ -213,5 +214,10 @@ export function abandonSession() {
 
 export function categoryLabel(ids: string[], data: QuizData): string {
   if (!ids.length || ids.length === data.categories.length) return 'Усі теми'
+  if (ids.length > 1) {
+    const subjects = new Set(ids.map((id) => splitTitle(data.categories.find((c) => c.id === id)?.title ?? '').subject))
+    const [only] = subjects
+    if (subjects.size === 1 && only) return `${only} (весь розділ)`
+  }
   return ids.map((id) => data.categories.find((c) => c.id === id)?.title ?? id).join(', ')
 }

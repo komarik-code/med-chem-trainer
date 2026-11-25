@@ -5,7 +5,8 @@ import { useStore } from '../lib/store'
 import { progressStore } from '../lib/progress'
 import { MODES, MODE_ORDER } from '../lib/session'
 import { aggregate, percent, questionsWord } from '../lib/stats'
-import { splitTitle } from '../lib/titles'
+import { SUBJECT_PREFIX, resolveCategoryIds, splitTitle } from '../lib/titles'
+import type { Category } from '../lib/types'
 import { ModeIcon, MODE_TONE } from '../components/ModeIcon'
 import { Card, PageHeader, ProgressRing, SectionTitle, StatTile, cx } from '../components/ui'
 
@@ -14,8 +15,13 @@ export function CategoryPage() {
   const data = useQuizData()
   const progress = useStore(progressStore)
   const nav = useNavigate()
-  const category = data.categories.find((c) => c.id === id)
-  if (!category) return <Navigate to="/" replace />
+  const ids = id ? resolveCategoryIds(id, data.categories) : null
+  if (!id || !ids) return <Navigate to="/" replace />
+  const isSubject = id.startsWith(SUBJECT_PREFIX)
+  const parts = data.categories.filter((c) => ids.includes(c.id))
+  const category: Category = isSubject
+    ? { id, title: `${id.slice(SUBJECT_PREFIX.length)} (Усі теми разом)`, description: `${parts.length} тем`, count: 0, file: '', questions: parts.flatMap((c) => c.questions) }
+    : parts[0]
 
   const a = aggregate(category.questions, progress)
   const { main, subject } = splitTitle(category.title)
@@ -51,7 +57,7 @@ export function CategoryPage() {
         {MODE_ORDER.map((m) => {
           const badge = m === 'mistakes' ? a.review : m === 'weak' ? category.questions.filter((q) => (progress.questions[q.id]?.wrong ?? 0) > 0).length : null
           return (
-            <Card key={m} onClick={() => nav(`/setup/${m}?cat=${category.id}`)} className="flex items-center gap-3 p-3.5">
+            <Card key={m} onClick={() => nav(`/setup/${m}?cat=${encodeURIComponent(category.id)}`)} className="flex items-center gap-3 p-3.5">
               <div className={cx('grid size-11 shrink-0 place-items-center rounded-2xl', MODE_TONE[m])}>
                 <ModeIcon mode={m} className="size-5" />
               </div>

@@ -1,0 +1,69 @@
+{
+ "id": "praktykum-06",
+ "title": "Медична біологія — практикум за темами (тема 6)",
+ "description": "Заняття № 6",
+ "questions": [
+  {
+   "id": "praktykum-06-58be2e753e",
+   "number": 1,
+   "text": "In assessing a patient with osteogenesis imperfecta, a history of bone fractures, as well as blue sclerae, are noted. These findings are an example of",
+   "options": [
+    {
+     "id": "A",
+     "html": "Allelic heterogeneity"
+    },
+    {
+     "id": "B",
+     "html": "Gain-of-function mutation"
+    },
+    {
+     "id": "C",
+     "html": "Locus heterogeneity"
+    },
+    {
+     "id": "D",
+     "html": "Multiple mutations"
+    },
+    {
+     "id": "E",
+     "html": "Pleiotropy"
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-06-13574c7845",
+   "number": 1,
+   "text": "При огляді пацієнта з порушенням остеогенезу відзначають переломи кісток, а також сині склери. Ці результати є прикладом",
+   "options": [
+    {
+     "id": "A",
+     "html": "Алельної гетерогенності"
+    },
+    {
+     "id": "B",
+     "html": "Посилення функціональної мутації"
+    },
+    {
+     "id": "C",
+     "html": "Локусної гетерогенності"
+    },
+    {
+     "id": "D",
+     "html": "Багаторазових мутацій"
+    },
+    {
+     "id": "E",
+     "html": "Блейотропії"
+    }
+   ],
+   "correct": [
+    "E"
+   ],
+   "multiple": false
+  }
+ ]
+}

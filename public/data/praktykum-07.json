@@ -1,0 +1,69 @@
+{
+ "id": "praktykum-07",
+ "title": "Медична біологія — практикум за темами (тема 7)",
+ "description": "Зчеплене успадкування. Генетика статі.",
+ "questions": [
+  {
+   "id": "praktykum-07-08f5e25268",
+   "number": 1,
+   "text": "A 25-year-old woman has mild expression of hemophilia A. A genetic diagnosis reveals that she is a heterozygous carrier of a mutation in the X-linked factor VIII gene. What is the most likely explanation for mild expression of the disease in this individual?",
+   "options": [
+    {
+     "id": "A",
+     "html": "A high proportion of the X chromosomes carrying the mutation are active in this woman."
+    },
+    {
+     "id": "B",
+     "html": "Her father is affected, and her mother is a heterozygous carrier."
+    },
+    {
+     "id": "C",
+     "html": "Nonsense mutation causing truncated protein."
+    },
+    {
+     "id": "D",
+     "html": "One of her X chromosomes carries the SRY gene."
+    },
+    {
+     "id": "E",
+     "html": "X inactivation does not affect the entire chromosome."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-07-c93cd6898f",
+   "number": 1,
+   "text": "У 25-річної жінки спостерігається легка форма гемофілії А. Виявлено, що вона є гетерозиготним носієм мутації в Х-зчепленому гені фактора VIII. Яке найімовірніше пояснення легкої форми захворювання у жінки?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Висока частка Х-хромосом, що несуть мутацію, активна у цієї жінки."
+    },
+    {
+     "id": "B",
+     "html": "Її батько хворий, а мати є гетерозиготним носієм."
+    },
+    {
+     "id": "C",
+     "html": "Нонсенс мутації, що викликають синтез вкороченого білка."
+    },
+    {
+     "id": "D",
+     "html": "Одна з її Х-хромосом несе ген SRY."
+    },
+    {
+     "id": "E",
+     "html": "Інактивація Х-хромосоми не впливає на всю хромосому."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  }
+ ]
+}

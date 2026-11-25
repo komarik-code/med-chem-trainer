@@ -1,0 +1,317 @@
+{
+ "id": "praktykum-10",
+ "title": "Медична біологія — практикум за темами (тема 10)",
+ "description": "Хромосомні хвороби",
+ "questions": [
+  {
+   "id": "praktykum-10-5e92ad0eac",
+   "number": 1,
+   "text": "A 26-year-old woman has produced two children with Down syndrome, and she has also had two miscarriages. Which of the following would be the best explanation?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Her first cousin has Down syndrome."
+    },
+    {
+     "id": "B",
+     "html": "Her husband is 62 years old."
+    },
+    {
+     "id": "C",
+     "html": "She carries a reciprocal translocation involving 14 and 18 chromosomes."
+    },
+    {
+     "id": "D",
+     "html": "She carries a Robertsonian translocation involving 14 and 21 chromosomes."
+    },
+    {
+     "id": "E",
+     "html": "She was exposed to multiple x-rays as a child."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-10-44eb7db7df",
+   "number": 1,
+   "text": "26-річна жінка народила двох дітей із синдромом Дауна і у неї, також, було два викидні. Що з наступного є найімовірнішим поясненням цього?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Її двоюрідний брат має синдром Дауна."
+    },
+    {
+     "id": "B",
+     "html": "Її чоловікові 62 роки."
+    },
+    {
+     "id": "C",
+     "html": "Вона є носієм реципрокної транслокації між 14 і 18 хромосомами."
+    },
+    {
+     "id": "D",
+     "html": "Вона носій Робертсонівської транслокації між 14 і 21 хромосомами."
+    },
+    {
+     "id": "E",
+     "html": "У її дитинстві були численні рентгенівські випромінювання."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-10-eee874cbd9",
+   "number": 2,
+   "text": "A woman brings her 16-year-old daughter to a physician because she has not yet begun menstruating. Although her parents are both 1.75 meters, the patient is 1.5 meters and has always been below the 50th percentile in height. Physical examination reveals no breast development. She has no problems in school and is of normal intelligence. What is the most likely underlying basis for her condition?",
+   "options": [
+    {
+     "id": "A",
+     "html": "A 45,X karyotype."
+    },
+    {
+     "id": "B",
+     "html": "A balanced reciprocal translocation."
+    },
+    {
+     "id": "C",
+     "html": "A balanced Robertsonian translocation."
+    },
+    {
+     "id": "D",
+     "html": "Two Barr bodies."
+    },
+    {
+     "id": "E",
+     "html": "Deletion of an imprinted locus."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-10-831e1f006d",
+   "number": 2,
+   "text": "Жінка приводить свою 16 річну дочку до лікаря зі скаргами на відсутність менструації у неї. Незважаючи на те, що батьки мають ріст 1,75 см, пацієнтка ростом 1,5 см. Молочні залози у дівчини недорозвинені. У школі проблеми з навчанням відсутні, а її інтелектуальний розвиток у нормі. Що найімовірніше є основою такого стану у дівчинки?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Каріотип 45, Х."
+    },
+    {
+     "id": "B",
+     "html": "Збалансована реципрокна транслокація."
+    },
+    {
+     "id": "C",
+     "html": "Збалансована Робертсонівська транслокація."
+    },
+    {
+     "id": "D",
+     "html": "Два тільця Барра."
+    },
+    {
+     "id": "E",
+     "html": "Делеція в ділянці імпринтингу."
+    }
+   ],
+   "correct": [
+    "A"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-10-9f158bb352",
+   "number": 3,
+   "text": "A 5-year-old, mentally retarded boy is brought to the city from a rural community for evaluation. A careful history reveals mental retardation in a number of other family members, especially the males. Physical examination is remarkable for a long face with large ears, a large jaw, and bilateral enlargement of the testes. This presentation is suggestive of:",
+   "options": [
+    {
+     "id": "A",
+     "html": "Down syndrome."
+    },
+    {
+     "id": "B",
+     "html": "Edward's syndrome."
+    },
+    {
+     "id": "C",
+     "html": "Fragile X syndrome."
+    },
+    {
+     "id": "D",
+     "html": "Klinefelter syndrome."
+    },
+    {
+     "id": "E",
+     "html": "Turner syndrome."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-10-705b20c8e4",
+   "number": 3,
+   "text": "5 річний, розумово-відсталий хлопчик направлений у місто для огляду. З анамнезу відомо, що у сім'ї дитини є кілька осіб із схожими порушеннями, переважно чоловічої статі. При фізичному огляді у дитини виявлено видовжене обличчя, великі вуха, великі щелепи, білатеральне збільшення яєчок. Для якої спадкової хвороби характерні вказані особливості?",
+   "options": [
+    {
+     "id": "A",
+     "html": "Синдром Дауна."
+    },
+    {
+     "id": "B",
+     "html": "Синдром Едвардса."
+    },
+    {
+     "id": "C",
+     "html": "Синдром ламкої Х хромосоми."
+    },
+    {
+     "id": "D",
+     "html": "Синдром Клайнфельтера."
+    },
+    {
+     "id": "E",
+     "html": "Синдром Тернера."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-10-6fc1f05812",
+   "number": 4,
+   "text": "On physical examination, a newborn is found to have micrognathia, a prominent occiput, low-set ears, and rocker-bottom feet. There is very little mental development during the first months of life, and the infant dies of cardiac complications after 8 months. A complete karyotype of this child would show which of the following?",
+   "options": [
+    {
+     "id": "A",
+     "html": "45, X."
+    },
+    {
+     "id": "B",
+     "html": "XXY."
+    },
+    {
+     "id": "C",
+     "html": "Trisomy 13."
+    },
+    {
+     "id": "D",
+     "html": "Trisomy 18."
+    },
+    {
+     "id": "E",
+     "html": "Trisomy 21."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-10-142960982f",
+   "number": 4,
+   "text": "При фізичному огляді у новонародженого було виявлено мікрогнатію, виступаючу потилицю, низько посаджені вуха, нижні кінцівки у вигляді качалки. Протягом перших місяців життя спостерігалося затримка у розумовому розвитку, дитина померла у віці 8 місяців від серцево-судинних ускладнень. Вкажіть каріотип описаної дитини.",
+   "options": [
+    {
+     "id": "A",
+     "html": "45, X."
+    },
+    {
+     "id": "B",
+     "html": "XXY."
+    },
+    {
+     "id": "C",
+     "html": "Трисомія 13."
+    },
+    {
+     "id": "D",
+     "html": "Трисомія 18."
+    },
+    {
+     "id": "E",
+     "html": "Трисомія 21."
+    }
+   ],
+   "correct": [
+    "D"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-10-9c62244972",
+   "number": 5,
+   "text": "Examination of a late aborted fetus reveals a small head, small eyes, prominent cleft lip and palate, 6 fingers on each hand, and dextrocardia. The developmental abnormalities noted in this fetus were probably due to which of the following?",
+   "options": [
+    {
+     "id": "A",
+     "html": "5p-."
+    },
+    {
+     "id": "B",
+     "html": "45, XO."
+    },
+    {
+     "id": "C",
+     "html": "Trisomy 13."
+    },
+    {
+     "id": "D",
+     "html": "Trisomy 18."
+    },
+    {
+     "id": "E",
+     "html": "Trisomy 21."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  },
+  {
+   "id": "praktykum-10-d7e91b056e",
+   "number": 5,
+   "text": "При дослідженні пізнього абортивного матеріалу у плода виявлено маленьку голову, маленькі очі, добре виражені заячу губу та вовчу пащу, шість пальців на кожній руці, розташування серця з правого боку. З якими змінами хромосом пов'язане дане захворювання?",
+   "options": [
+    {
+     "id": "A",
+     "html": "5p-."
+    },
+    {
+     "id": "B",
+     "html": "45, X0."
+    },
+    {
+     "id": "C",
+     "html": "Трисомія за 13-ою хромосомою."
+    },
+    {
+     "id": "D",
+     "html": "Трисомія за 18-ою хромосомою."
+    },
+    {
+     "id": "E",
+     "html": "Трисомія за 21-ою хромосомою."
+    }
+   ],
+   "correct": [
+    "C"
+   ],
+   "multiple": false
+  }
+ ]
+}

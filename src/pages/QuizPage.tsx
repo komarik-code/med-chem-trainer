@@ -49,7 +49,8 @@ function MissingQuestion({ session }: { session: ActiveSession }) {
   const data = useQuizData()
   useEffect(() => {
     const ids = session.questionIds.filter((id) => data.byId.has(id))
-    sessionStore.set(ids.length ? { ...session, questionIds: ids, index: Math.min(session.index, ids.length - 1) } : null)
+    const keep = <T,>(rec: Record<string, T>) => Object.fromEntries(Object.entries(rec).filter(([id]) => data.byId.has(id)))
+    sessionStore.set(ids.length ? { ...session, questionIds: ids, answers: keep(session.answers), checked: keep(session.checked), index: Math.min(session.index, ids.length - 1) } : null)
   }, [session, data])
   return null
 }

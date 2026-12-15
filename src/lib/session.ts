@@ -214,6 +214,8 @@ export function abandonSession() {
 
 export function categoryLabel(ids: string[], data: QuizData): string {
   if (!ids.length || ids.length === data.categories.length) return 'Усі теми'
+  // тему могли прибрати з бази, а в історії вона лишилась
+  if (!data.categories.some((c) => ids.includes(c.id))) return 'Видалена тема'
   if (ids.length > 1) {
     const subjects = new Set(ids.map((id) => splitTitle(data.categories.find((c) => c.id === id)?.title ?? '').subject))
     const [only] = subjects

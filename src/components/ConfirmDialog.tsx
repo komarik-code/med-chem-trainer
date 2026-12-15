@@ -1,4 +1,5 @@
 import { useEffect, useRef, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
 import { Button } from './ui'
 
 export function ConfirmDialog({
@@ -32,7 +33,8 @@ export function ConfirmDialog({
   }, [open, onCancel])
 
   if (!open) return null
-  return (
+  // портал у body: сторінки обгорнуті в animate-in, а його transform прив’язує fixed до низу сторінки, а не екрана
+  return createPortal(
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/40 p-3 backdrop-blur-[2px] sm:items-center" onClick={onCancel} role="presentation">
       <div
         role="alertdialog"
@@ -53,6 +55,7 @@ export function ConfirmDialog({
           </Button>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   )
 }

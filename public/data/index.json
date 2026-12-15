@@ -118,34 +118,6 @@
    "description": "База кафедри ТНМУ, англ.",
    "count": 30,
    "file": "data/bio-tnmu-prof.json"
-  },
-  {
-   "id": "bio-knmu-uk",
-   "title": "Медична біологія — бази Крок (ХНМУ, укр.)",
-   "description": "Збірник Крок-1 ХНМУ",
-   "count": 132,
-   "file": "data/bio-knmu-uk.json"
-  },
-  {
-   "id": "bio-knmu-en",
-   "title": "Медична біологія — бази Крок (ХНМУ, англ.)",
-   "description": "Krok-1 test base ХНМУ 2016–2017",
-   "count": 79,
-   "file": "data/bio-knmu-en.json"
-  },
-  {
-   "id": "bio-onmedu",
-   "title": "Медична біологія — бази Крок (ОНМедУ, розділи 1–3)",
-   "description": "Тести Крок ОНМедУ",
-   "count": 486,
-   "file": "data/bio-onmedu.json"
-  },
-  {
-   "id": "bio-sumdu-en",
-   "title": "Медична біологія — бази Крок (СумДУ, англ.)",
-   "description": "Test Items on Medical Biology Krok-1 (2001–2019)",
-   "count": 376,
-   "file": "data/bio-sumdu-en.json"
   }
  ]
 }

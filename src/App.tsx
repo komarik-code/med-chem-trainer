@@ -32,7 +32,10 @@ function useTheme() {
 
 function ScrollToTop() {
   const { pathname } = useLocation()
-  useEffect(() => window.scrollTo(0, 0), [pathname])
+  // у дужках навмисно: нові Chromium повертають зі scrollTo Promise, і React падав би, прийнявши його за cleanup
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
   return null
 }
 

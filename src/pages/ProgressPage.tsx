@@ -10,6 +10,7 @@ import type { ProgressData, ThemePref } from '../lib/types'
 import { ModeIcon, MODE_TONE } from '../components/ModeIcon'
 import { StreakCard } from '../components/Streak'
 import { BackupDisclaimer } from '../components/BackupReminder'
+import { OfflineCard } from '../components/OfflineCard'
 import { downloadBackup } from '../lib/backup'
 import { ConfirmDialog } from '../components/ConfirmDialog'
 import { Button, Card, PageHeader, ProgressBar, SectionTitle, StatTile, cx } from '../components/ui'
@@ -159,6 +160,9 @@ export function ProgressPage() {
           </button>
         ))}
       </div>
+
+      <SectionTitle>Апка без інтернету</SectionTitle>
+      <OfflineCard />
 
       <SectionTitle>Дані</SectionTitle>
       <Card className="p-4">
